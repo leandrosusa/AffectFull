@@ -1,0 +1,28 @@
+{
+  "seed": 20261115,
+  "methods": [
+    "one_shot",
+    "unchanged_retry",
+    "rule_based",
+    "equal_weight_bandit",
+    "optimized_bandit"
+  ],
+  "max_attempts": 4,
+  "second_generator": {
+    "model_id": "stabilityai/stable-diffusion-xl-base-1.0",
+    "revision": "462165984030d82259a11f4367a4eed129e94a7b",
+    "variant": "fp16",
+    "dtype": "float16",
+    "height": 1024,
+    "width": 1024,
+    "steps": 36,
+    "guidance": 7.5,
+    "prompt_encoder": "compel_long",
+    "compel_version": "2.3.1"
+  },
+  "runtime": {
+    "max_gpu_hours_per_invocation": 45.0,
+    "max_new_validation_calls_per_worker": 2000,
+    "rate_limit_rpm": 30.0
+  }
+}

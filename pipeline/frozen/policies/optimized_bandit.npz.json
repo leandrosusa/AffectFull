@@ -1,0 +1,13 @@
+{
+  "actions": [
+    "joint_affect_repair",
+    "valence_repair",
+    "arousal_repair",
+    "semantic_repair",
+    "diversify_scene",
+    "fresh_regeneration"
+  ],
+  "dimension": 10,
+  "alpha": 0.75,
+  "ridge": 1.0
+}

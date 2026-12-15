@@ -1,0 +1,2 @@
+comparison,matched_pairs,distance_difference,distance_ci_low,distance_ci_high,hit_rate_difference,hit_ci_low,hit_ci_high,bootstrap,scope
+sdxl minus zimage_replication,98,0.05140591939890143,0.01089606906763899,0.09178665619123645,0.08163265306122448,-0.02040816326530612,0.11224489795918367,resample participant blocks and paired target-cell clusters; diagnostic sample excluded,Five-policy mixture; NOT a powered human comparison of all individual policies.

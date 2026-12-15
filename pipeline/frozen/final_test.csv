@@ -1,0 +1,491 @@
+episode_id,phase,target_valence,target_arousal,cell_id,repetition,template_id,category,base_scene,seed,order_index
+final_test__V1_A1__r08__home_07,final_test,1.0,1.0,V1_A1,8,home_07,home_indoor,an apartment balcony overlooking nearby buildings,479289061,0
+final_test__V3_A5__r05__travel_06,final_test,3.0,5.0,V3_A5,5,travel_06,travel_transport,a bicycle rider moving along a riverside path,1088460029,1
+final_test__V6_A4__r05__travel_04,final_test,6.0,4.0,V6_A4,5,travel_04,travel_transport,a ferry approaching a city waterfront,2146563665,2
+final_test__V4_A3__r03__animals_01,final_test,4.0,3.0,V4_A3,3,animals_01,animals,a dog standing in a grassy field near a fence,1346465933,3
+final_test__V7_A1__r01__travel_06,final_test,7.0,1.0,V7_A1,1,travel_06,travel_transport,a bicycle rider moving along a riverside path,826721866,4
+final_test__V7_A6__r04__social_07,final_test,7.0,6.0,V7_A6,4,social_07,social_interaction,a pair of visitors looking at an exhibit in a museum,1223548382,5
+final_test__V7_A7__r04__activity_01,final_test,7.0,7.0,V7_A7,4,activity_01,sports_activity,a runner moving along an outdoor track,595654357,6
+final_test__V6_A5__r00__portrait_01,final_test,6.0,5.0,V6_A5,0,portrait_01,individual_portrait,an adult standing beside a window in a simple room,2075866456,7
+final_test__V3_A4__r08__work_08,final_test,3.0,4.0,V3_A4,8,work_08,work_learning,a librarian organizing books along a shelf,1532566012,8
+final_test__V1_A4__r08__social_03,final_test,1.0,4.0,V1_A4,8,social_03,social_interaction,two neighbors greeting each other beside a residential walkway,1022494561,9
+final_test__V1_A5__r01__work_05,final_test,1.0,5.0,V1_A5,1,work_05,work_learning,a craftsperson arranging tools in a workshop,590255381,10
+final_test__V5_A3__r03__travel_01,final_test,5.0,3.0,V5_A3,3,travel_01,travel_transport,a passenger train moving through an open landscape,420970044,11
+final_test__V2_A5__r05__animals_02,final_test,2.0,5.0,V2_A5,5,animals_02,animals,a cat resting beside a window in a home interior,1761434947,12
+final_test__V5_A4__r06__objects_06,final_test,5.0,4.0,V5_A4,6,objects_06,food_objects,a row of tools arranged on a workshop surface,1419694315,13
+final_test__V3_A1__r01__work_07,final_test,3.0,1.0,V3_A1,1,work_07,work_learning,an engineer inspecting equipment in an industrial room,858076084,14
+final_test__V4_A3__r08__social_01,final_test,4.0,3.0,V4_A3,8,social_01,social_interaction,two adults having a conversation at an outdoor cafe table,1850837698,15
+final_test__V3_A4__r03__nature_01,final_test,3.0,4.0,V3_A4,3,nature_01,nature_landscape,a broad mountain valley viewed from a hillside trail,1994219019,16
+final_test__V4_A6__r03__portrait_07,final_test,4.0,6.0,V4_A6,3,portrait_07,individual_portrait,a person standing under a streetlight in the early evening,1247256483,17
+final_test__V7_A7__r05__travel_07,final_test,7.0,7.0,V7_A7,5,travel_07,travel_transport,an empty road passing beneath an overpass,1702862094,18
+final_test__V3_A2__r09__urban_04,final_test,3.0,2.0,V3_A2,9,urban_04,urban_public_space,a subway entrance beside a busy sidewalk,174633412,19
+final_test__V4_A1__r02__travel_08,final_test,4.0,1.0,V4_A1,2,travel_08,travel_transport,a small boat crossing a broad lake,1858865196,20
+final_test__V2_A7__r04__objects_03,final_test,2.0,7.0,V2_A7,4,objects_03,food_objects,a bicycle leaning against a brick wall,1248239213,21
+final_test__V4_A7__r03__nature_01,final_test,4.0,7.0,V4_A7,3,nature_01,nature_landscape,a broad mountain valley viewed from a hillside trail,699611482,22
+final_test__V2_A2__r07__work_05,final_test,2.0,2.0,V2_A2,7,work_05,work_learning,a craftsperson arranging tools in a workshop,1995199877,23
+final_test__V2_A3__r06__work_02,final_test,2.0,3.0,V2_A3,6,work_02,work_learning,a teacher standing beside a classroom board,654461310,24
+final_test__V7_A2__r00__travel_04,final_test,7.0,2.0,V7_A2,0,travel_04,travel_transport,a ferry approaching a city waterfront,1370223476,25
+final_test__V2_A4__r00__nature_06,final_test,2.0,4.0,V2_A4,0,nature_06,nature_landscape,a desert plain with layered rock formations,863136207,26
+final_test__V2_A4__r06__animals_02,final_test,2.0,4.0,V2_A4,6,animals_02,animals,a cat resting beside a window in a home interior,2115164978,27
+final_test__V2_A3__r09__home_02,final_test,2.0,3.0,V2_A3,9,home_02,home_indoor,a bedroom with a neatly made bed and bedside lamp,1006323695,28
+final_test__V1_A3__r07__portrait_06,final_test,1.0,3.0,V1_A3,7,portrait_06,individual_portrait,an adult looking across a broad landscape from a viewpoint,1622704898,29
+final_test__V1_A5__r06__nature_07,final_test,1.0,5.0,V1_A5,6,nature_07,nature_landscape,a lake surrounded by trees and low hills,1093947829,30
+final_test__V7_A6__r07__urban_06,final_test,7.0,6.0,V7_A6,7,urban_06,urban_public_space,a city bridge crossing a river between buildings,1081680122,31
+final_test__V4_A2__r03__work_06,final_test,4.0,2.0,V4_A2,3,work_06,work_learning,a medical professional walking through a hospital corridor,2020104637,32
+final_test__V4_A1__r01__activity_08,final_test,4.0,1.0,V4_A1,1,activity_08,sports_activity,a climber ascending an indoor climbing wall,971591325,33
+final_test__V2_A2__r02__nature_05,final_test,2.0,2.0,V2_A2,2,nature_05,nature_landscape,a waterfall descending into a wooded basin,77583190,34
+final_test__V5_A7__r06__nature_02,final_test,5.0,7.0,V5_A7,6,nature_02,nature_landscape,a coastal shoreline with rocks and open water,1325279045,35
+final_test__V4_A3__r05__home_08,final_test,4.0,3.0,V4_A3,5,home_08,home_indoor,a staircase and entryway inside a residential building,452732871,36
+final_test__V4_A2__r07__portrait_08,final_test,4.0,2.0,V4_A2,7,portrait_08,individual_portrait,an adult sitting at a table with a cup and a notebook,1329238110,37
+final_test__V1_A4__r04__objects_04,final_test,1.0,4.0,V1_A4,4,objects_04,food_objects,an old suitcase resting beside a doorway,1683511381,38
+final_test__V3_A5__r02__nature_03,final_test,3.0,5.0,V3_A5,2,nature_03,nature_landscape,a dense forest path extending into the distance,2004481228,39
+final_test__V1_A7__r07__travel_01,final_test,1.0,7.0,V1_A7,7,travel_01,travel_transport,a passenger train moving through an open landscape,1789660818,40
+final_test__V2_A7__r08__social_05,final_test,2.0,7.0,V2_A7,8,social_05,social_interaction,two colleagues speaking beside a conference-room window,1740551287,41
+final_test__V6_A6__r06__animals_02,final_test,6.0,6.0,V6_A6,6,animals_02,animals,a cat resting beside a window in a home interior,1485142423,42
+final_test__V5_A3__r06__animals_01,final_test,5.0,3.0,V5_A3,6,animals_01,animals,a dog standing in a grassy field near a fence,1806676490,43
+final_test__V7_A5__r07__travel_06,final_test,7.0,5.0,V7_A5,7,travel_06,travel_transport,a bicycle rider moving along a riverside path,1859153572,44
+final_test__V7_A2__r07__nature_04,final_test,7.0,2.0,V7_A2,7,nature_04,nature_landscape,an open field beneath a wide sky,653988941,45
+final_test__V1_A6__r04__portrait_01,final_test,1.0,6.0,V1_A6,4,portrait_01,individual_portrait,an adult standing beside a window in a simple room,260588696,46
+final_test__V4_A6__r05__social_05,final_test,4.0,6.0,V4_A6,5,social_05,social_interaction,two colleagues speaking beside a conference-room window,2067022728,47
+final_test__V1_A1__r01__social_01,final_test,1.0,1.0,V1_A1,1,social_01,social_interaction,two adults having a conversation at an outdoor cafe table,621547077,48
+final_test__V1_A6__r01__animals_04,final_test,1.0,6.0,V1_A6,1,animals_04,animals,a flock of birds gathered beside a shallow lake,871101945,49
+final_test__V6_A3__r08__work_03,final_test,6.0,3.0,V6_A3,8,work_03,work_learning,a student studying at a desk with books and a laptop,889729510,50
+final_test__V7_A6__r06__travel_01,final_test,7.0,6.0,V7_A6,6,travel_01,travel_transport,a passenger train moving through an open landscape,1097822720,51
+final_test__V2_A1__r00__objects_04,final_test,2.0,1.0,V2_A1,0,objects_04,food_objects,an old suitcase resting beside a doorway,692807314,52
+final_test__V7_A3__r00__urban_02,final_test,7.0,3.0,V7_A3,0,urban_02,urban_public_space,a public square surrounded by mid-rise buildings,825251986,53
+final_test__V7_A5__r03__portrait_08,final_test,7.0,5.0,V7_A5,3,portrait_08,individual_portrait,an adult sitting at a table with a cup and a notebook,141384012,54
+final_test__V6_A4__r01__portrait_07,final_test,6.0,4.0,V6_A4,1,portrait_07,individual_portrait,a person standing under a streetlight in the early evening,1822813400,55
+final_test__V3_A7__r05__work_06,final_test,3.0,7.0,V3_A7,5,work_06,work_learning,a medical professional walking through a hospital corridor,524247468,56
+final_test__V4_A4__r03__objects_01,final_test,4.0,4.0,V4_A4,3,objects_01,food_objects,"a table holding fruit, bread, and simple ceramic dishes",454402159,57
+final_test__V6_A5__r09__home_02,final_test,6.0,5.0,V6_A5,9,home_02,home_indoor,a bedroom with a neatly made bed and bedside lamp,473106855,58
+final_test__V7_A3__r02__animals_04,final_test,7.0,3.0,V7_A3,2,animals_04,animals,a flock of birds gathered beside a shallow lake,827663548,59
+final_test__V2_A1__r09__animals_08,final_test,2.0,1.0,V2_A1,9,animals_08,animals,a fox standing on a forest trail,1625338098,60
+final_test__V7_A1__r09__social_03,final_test,7.0,1.0,V7_A1,9,social_03,social_interaction,two neighbors greeting each other beside a residential walkway,625889879,61
+final_test__V1_A6__r00__work_01,final_test,1.0,6.0,V1_A6,0,work_01,work_learning,a researcher examining materials on a laboratory bench,1485966148,62
+final_test__V2_A5__r06__objects_07,final_test,2.0,5.0,V2_A5,6,objects_07,food_objects,a meal served on a plate beside a drinking glass,1387218784,63
+final_test__V4_A6__r04__nature_03,final_test,4.0,6.0,V4_A6,4,nature_03,nature_landscape,a dense forest path extending into the distance,1442570431,64
+final_test__V5_A1__r08__animals_05,final_test,5.0,1.0,V5_A1,8,animals_05,animals,a deer at the edge of a wooded clearing,1882596649,65
+final_test__V5_A5__r06__home_04,final_test,5.0,5.0,V5_A5,6,home_04,home_indoor,a hallway connecting several rooms in a house,2055797319,66
+final_test__V1_A5__r07__social_03,final_test,1.0,5.0,V1_A5,7,social_03,social_interaction,two neighbors greeting each other beside a residential walkway,428508936,67
+final_test__V4_A7__r02__portrait_07,final_test,4.0,7.0,V4_A7,2,portrait_07,individual_portrait,a person standing under a streetlight in the early evening,1453449035,68
+final_test__V5_A3__r02__activity_05,final_test,5.0,3.0,V5_A3,2,activity_05,sports_activity,a cyclist riding on a paved road through open countryside,279990607,69
+final_test__V1_A5__r00__urban_02,final_test,1.0,5.0,V1_A5,0,urban_02,urban_public_space,a public square surrounded by mid-rise buildings,920017859,70
+final_test__V4_A5__r00__work_05,final_test,4.0,5.0,V4_A5,0,work_05,work_learning,a craftsperson arranging tools in a workshop,202552696,71
+final_test__V6_A2__r03__portrait_06,final_test,6.0,2.0,V6_A2,3,portrait_06,individual_portrait,an adult looking across a broad landscape from a viewpoint,1149515809,72
+final_test__V6_A4__r06__urban_08,final_test,6.0,4.0,V6_A4,6,urban_08,urban_public_space,a bus stop on a broad avenue during evening light,623773673,73
+final_test__V3_A7__r07__objects_02,final_test,3.0,7.0,V3_A7,7,objects_02,food_objects,a single chair positioned in the center of an unfurnished room,631794650,74
+final_test__V4_A2__r00__activity_03,final_test,4.0,2.0,V4_A2,0,activity_03,sports_activity,a swimmer moving through an indoor pool lane,1929389453,75
+final_test__V1_A2__r08__portrait_04,final_test,1.0,2.0,V1_A2,8,portrait_04,individual_portrait,a person reading a book in a softly lit study,1049161863,76
+final_test__V2_A5__r08__portrait_05,final_test,2.0,5.0,V2_A5,8,portrait_05,individual_portrait,a person pausing beside a doorway before entering a building,685215417,77
+final_test__V6_A3__r00__objects_02,final_test,6.0,3.0,V6_A3,0,objects_02,food_objects,a single chair positioned in the center of an unfurnished room,302433855,78
+final_test__V4_A2__r09__social_06,final_test,4.0,2.0,V4_A2,9,social_06,social_interaction,several people waiting together at a train platform,771132344,79
+final_test__V6_A1__r03__home_03,final_test,6.0,1.0,V6_A1,3,home_03,home_indoor,a kitchen counter with utensils and prepared ingredients,1389301752,80
+final_test__V6_A6__r03__travel_03,final_test,6.0,6.0,V6_A6,3,travel_03,travel_transport,an airplane visible beyond an airport terminal window,1583964927,81
+final_test__V4_A5__r07__activity_05,final_test,4.0,5.0,V4_A5,7,activity_05,sports_activity,a cyclist riding on a paved road through open countryside,603659313,82
+final_test__V6_A5__r03__activity_05,final_test,6.0,5.0,V6_A5,3,activity_05,sports_activity,a cyclist riding on a paved road through open countryside,1058529881,83
+final_test__V4_A5__r06__social_05,final_test,4.0,5.0,V4_A5,6,social_05,social_interaction,two colleagues speaking beside a conference-room window,2100926203,84
+final_test__V3_A6__r05__urban_07,final_test,3.0,6.0,V3_A6,5,urban_07,urban_public_space,a neighborhood market street with outdoor displays,1249599531,85
+final_test__V7_A5__r09__work_03,final_test,7.0,5.0,V7_A5,9,work_03,work_learning,a student studying at a desk with books and a laptop,1403452349,86
+final_test__V7_A1__r08__nature_04,final_test,7.0,1.0,V7_A1,8,nature_04,nature_landscape,an open field beneath a wide sky,327082406,87
+final_test__V7_A1__r02__urban_01,final_test,7.0,1.0,V7_A1,2,urban_01,urban_public_space,a downtown intersection with pedestrians and storefronts,1692258858,88
+final_test__V1_A6__r03__home_07,final_test,1.0,6.0,V1_A6,3,home_07,home_indoor,an apartment balcony overlooking nearby buildings,847807144,89
+final_test__V4_A2__r05__objects_01,final_test,4.0,2.0,V4_A2,5,objects_01,food_objects,"a table holding fruit, bread, and simple ceramic dishes",558656379,90
+final_test__V2_A6__r01__travel_06,final_test,2.0,6.0,V2_A6,1,travel_06,travel_transport,a bicycle rider moving along a riverside path,617076372,91
+final_test__V3_A2__r07__activity_07,final_test,3.0,2.0,V3_A2,7,activity_07,sports_activity,a person practicing yoga in a simple studio,752362384,92
+final_test__V5_A2__r04__travel_02,final_test,5.0,2.0,V5_A2,4,travel_02,travel_transport,a car traveling along a two-lane rural road,895634431,93
+final_test__V5_A6__r02__work_04,final_test,5.0,6.0,V5_A6,2,work_04,work_learning,an office worker reviewing documents at a workstation,921085531,94
+final_test__V7_A3__r04__home_08,final_test,7.0,3.0,V7_A3,4,home_08,home_indoor,a staircase and entryway inside a residential building,56296740,95
+final_test__V2_A1__r08__work_01,final_test,2.0,1.0,V2_A1,8,work_01,work_learning,a researcher examining materials on a laboratory bench,1090963118,96
+final_test__V1_A7__r01__objects_01,final_test,1.0,7.0,V1_A7,1,objects_01,food_objects,"a table holding fruit, bread, and simple ceramic dishes",599793683,97
+final_test__V1_A5__r08__activity_07,final_test,1.0,5.0,V1_A5,8,activity_07,sports_activity,a person practicing yoga in a simple studio,1398200743,98
+final_test__V4_A4__r04__home_01,final_test,4.0,4.0,V4_A4,4,home_01,home_indoor,"a living room with a sofa, table, and large window",1128676476,99
+final_test__V6_A6__r08__home_08,final_test,6.0,6.0,V6_A6,8,home_08,home_indoor,a staircase and entryway inside a residential building,2062642343,100
+final_test__V5_A1__r09__objects_07,final_test,5.0,1.0,V5_A1,9,objects_07,food_objects,a meal served on a plate beside a drinking glass,870834593,101
+final_test__V3_A4__r05__activity_02,final_test,3.0,4.0,V3_A4,5,activity_02,sports_activity,two people playing a game of tennis on a public court,1364580034,102
+final_test__V6_A4__r08__animals_06,final_test,6.0,4.0,V6_A4,8,animals_06,animals,a rabbit near garden plants and a stone path,2128873143,103
+final_test__V5_A4__r07__home_08,final_test,5.0,4.0,V5_A4,7,home_08,home_indoor,a staircase and entryway inside a residential building,1595503957,104
+final_test__V1_A2__r07__home_01,final_test,1.0,2.0,V1_A2,7,home_01,home_indoor,"a living room with a sofa, table, and large window",1224182296,105
+final_test__V4_A3__r00__travel_04,final_test,4.0,3.0,V4_A3,0,travel_04,travel_transport,a ferry approaching a city waterfront,925216506,106
+final_test__V4_A5__r03__home_02,final_test,4.0,5.0,V4_A5,3,home_02,home_indoor,a bedroom with a neatly made bed and bedside lamp,1466696183,107
+final_test__V4_A3__r06__portrait_01,final_test,4.0,3.0,V4_A3,6,portrait_01,individual_portrait,an adult standing beside a window in a simple room,1718906999,108
+final_test__V6_A2__r09__work_04,final_test,6.0,2.0,V6_A2,9,work_04,work_learning,an office worker reviewing documents at a workstation,1876920831,109
+final_test__V2_A5__r04__work_04,final_test,2.0,5.0,V2_A5,4,work_04,work_learning,an office worker reviewing documents at a workstation,2019133151,110
+final_test__V5_A7__r04__home_01,final_test,5.0,7.0,V5_A7,4,home_01,home_indoor,"a living room with a sofa, table, and large window",1998147333,111
+final_test__V5_A2__r07__animals_08,final_test,5.0,2.0,V5_A2,7,animals_08,animals,a fox standing on a forest trail,236034304,112
+final_test__V6_A2__r01__objects_07,final_test,6.0,2.0,V6_A2,1,objects_07,food_objects,a meal served on a plate beside a drinking glass,971183953,113
+final_test__V2_A3__r00__portrait_03,final_test,2.0,3.0,V2_A3,0,portrait_03,individual_portrait,an older adult walking along a quiet neighborhood sidewalk,1587649394,114
+final_test__V5_A4__r00__social_05,final_test,5.0,4.0,V5_A4,0,social_05,social_interaction,two colleagues speaking beside a conference-room window,54150605,115
+final_test__V5_A2__r09__home_03,final_test,5.0,2.0,V5_A2,9,home_03,home_indoor,a kitchen counter with utensils and prepared ingredients,815189415,116
+final_test__V4_A4__r08__activity_05,final_test,4.0,4.0,V4_A4,8,activity_05,sports_activity,a cyclist riding on a paved road through open countryside,1468271218,117
+final_test__V5_A1__r05__travel_03,final_test,5.0,1.0,V5_A1,5,travel_03,travel_transport,an airplane visible beyond an airport terminal window,830700184,118
+final_test__V1_A2__r09__nature_04,final_test,1.0,2.0,V1_A2,9,nature_04,nature_landscape,an open field beneath a wide sky,1522230040,119
+final_test__V5_A6__r00__travel_07,final_test,5.0,6.0,V5_A6,0,travel_07,travel_transport,an empty road passing beneath an overpass,1645494334,120
+final_test__V5_A6__r03__animals_07,final_test,5.0,6.0,V5_A6,3,animals_07,animals,several sheep moving across a hillside,1972291562,121
+final_test__V5_A1__r07__work_06,final_test,5.0,1.0,V5_A1,7,work_06,work_learning,a medical professional walking through a hospital corridor,1999689030,122
+final_test__V5_A5__r02__urban_03,final_test,5.0,5.0,V5_A5,2,urban_03,urban_public_space,a narrow city street lined with apartments,1944200459,123
+final_test__V2_A2__r05__travel_02,final_test,2.0,2.0,V2_A2,5,travel_02,travel_transport,a car traveling along a two-lane rural road,1099057489,124
+final_test__V2_A6__r09__social_01,final_test,2.0,6.0,V2_A6,9,social_01,social_interaction,two adults having a conversation at an outdoor cafe table,1303562102,125
+final_test__V6_A7__r02__travel_06,final_test,6.0,7.0,V6_A7,2,travel_06,travel_transport,a bicycle rider moving along a riverside path,1835065061,126
+final_test__V1_A2__r04__work_06,final_test,1.0,2.0,V1_A2,4,work_06,work_learning,a medical professional walking through a hospital corridor,1954981634,127
+final_test__V7_A2__r04__objects_06,final_test,7.0,2.0,V7_A2,4,objects_06,food_objects,a row of tools arranged on a workshop surface,6996118,128
+final_test__V2_A6__r00__activity_02,final_test,2.0,6.0,V2_A6,0,activity_02,sports_activity,two people playing a game of tennis on a public court,306105466,129
+final_test__V7_A2__r09__activity_08,final_test,7.0,2.0,V7_A2,9,activity_08,sports_activity,a climber ascending an indoor climbing wall,1310439948,130
+final_test__V6_A1__r04__portrait_08,final_test,6.0,1.0,V6_A1,4,portrait_08,individual_portrait,an adult sitting at a table with a cup and a notebook,1488206432,131
+final_test__V6_A1__r09__urban_04,final_test,6.0,1.0,V6_A1,9,urban_04,urban_public_space,a subway entrance beside a busy sidewalk,2021259948,132
+final_test__V7_A1__r07__portrait_07,final_test,7.0,1.0,V7_A1,7,portrait_07,individual_portrait,a person standing under a streetlight in the early evening,1382695687,133
+final_test__V4_A5__r08__travel_02,final_test,4.0,5.0,V4_A5,8,travel_02,travel_transport,a car traveling along a two-lane rural road,1110919251,134
+final_test__V5_A6__r09__activity_07,final_test,5.0,6.0,V5_A6,9,activity_07,sports_activity,a person practicing yoga in a simple studio,1075852781,135
+final_test__V3_A4__r06__travel_05,final_test,3.0,4.0,V3_A4,6,travel_05,travel_transport,travelers carrying bags through a railway station,363849392,136
+final_test__V6_A2__r00__animals_05,final_test,6.0,2.0,V6_A2,0,animals_05,animals,a deer at the edge of a wooded clearing,1289327572,137
+final_test__V3_A7__r01__social_01,final_test,3.0,7.0,V3_A7,1,social_01,social_interaction,two adults having a conversation at an outdoor cafe table,1685949539,138
+final_test__V5_A5__r09__social_08,final_test,5.0,5.0,V5_A5,9,social_08,social_interaction,three classmates working together around a library table,700745567,139
+final_test__V2_A3__r04__travel_02,final_test,2.0,3.0,V2_A3,4,travel_02,travel_transport,a car traveling along a two-lane rural road,352925083,140
+final_test__V2_A5__r00__social_05,final_test,2.0,5.0,V2_A5,0,social_05,social_interaction,two colleagues speaking beside a conference-room window,1524508375,141
+final_test__V5_A1__r01__portrait_03,final_test,5.0,1.0,V5_A1,1,portrait_03,individual_portrait,an older adult walking along a quiet neighborhood sidewalk,2040191236,142
+final_test__V2_A7__r02__work_08,final_test,2.0,7.0,V2_A7,2,work_08,work_learning,a librarian organizing books along a shelf,1529134729,143
+final_test__V7_A5__r05__social_02,final_test,7.0,5.0,V7_A5,5,social_02,social_interaction,a small group of friends standing together in a public park,96271061,144
+final_test__V3_A6__r01__nature_08,final_test,3.0,6.0,V3_A6,1,nature_08,nature_landscape,a snow-covered landscape with a small stand of trees,935265243,145
+final_test__V7_A6__r03__nature_08,final_test,7.0,6.0,V7_A6,3,nature_08,nature_landscape,a snow-covered landscape with a small stand of trees,50411475,146
+final_test__V7_A5__r01__objects_07,final_test,7.0,5.0,V7_A5,1,objects_07,food_objects,a meal served on a plate beside a drinking glass,413695768,147
+final_test__V3_A5__r08__animals_02,final_test,3.0,5.0,V3_A5,8,animals_02,animals,a cat resting beside a window in a home interior,234658853,148
+final_test__V3_A4__r02__portrait_02,final_test,3.0,4.0,V3_A4,2,portrait_02,individual_portrait,a young adult seated on a bench in an open plaza,1961628811,149
+final_test__V5_A5__r01__travel_05,final_test,5.0,5.0,V5_A5,1,travel_05,travel_transport,travelers carrying bags through a railway station,1484281415,150
+final_test__V2_A5__r09__nature_07,final_test,2.0,5.0,V2_A5,9,nature_07,nature_landscape,a lake surrounded by trees and low hills,383100143,151
+final_test__V7_A5__r02__home_02,final_test,7.0,5.0,V7_A5,2,home_02,home_indoor,a bedroom with a neatly made bed and bedside lamp,458544557,152
+final_test__V6_A1__r02__objects_04,final_test,6.0,1.0,V6_A1,2,objects_04,food_objects,an old suitcase resting beside a doorway,501115271,153
+final_test__V1_A6__r07__activity_04,final_test,1.0,6.0,V1_A6,7,activity_04,sports_activity,hikers following a marked trail across uneven terrain,1050822611,154
+final_test__V1_A2__r01__activity_08,final_test,1.0,2.0,V1_A2,1,activity_08,sports_activity,a climber ascending an indoor climbing wall,863291748,155
+final_test__V1_A5__r03__objects_03,final_test,1.0,5.0,V1_A5,3,objects_03,food_objects,a bicycle leaning against a brick wall,176671916,156
+final_test__V6_A2__r05__social_04,final_test,6.0,2.0,V6_A2,5,social_04,social_interaction,a family preparing a meal together in a kitchen,571961430,157
+final_test__V1_A2__r02__travel_04,final_test,1.0,2.0,V1_A2,2,travel_04,travel_transport,a ferry approaching a city waterfront,2017304511,158
+final_test__V4_A4__r07__social_02,final_test,4.0,4.0,V4_A4,7,social_02,social_interaction,a small group of friends standing together in a public park,782366668,159
+final_test__V2_A2__r01__portrait_04,final_test,2.0,2.0,V2_A2,1,portrait_04,individual_portrait,a person reading a book in a softly lit study,75060960,160
+final_test__V1_A7__r04__nature_05,final_test,1.0,7.0,V1_A7,4,nature_05,nature_landscape,a waterfall descending into a wooded basin,1516538535,161
+final_test__V4_A6__r02__home_05,final_test,4.0,6.0,V4_A6,2,home_05,home_indoor,a dining room with a set table and empty chairs,1417476336,162
+final_test__V5_A7__r00__urban_02,final_test,5.0,7.0,V5_A7,0,urban_02,urban_public_space,a public square surrounded by mid-rise buildings,1891571575,163
+final_test__V1_A6__r05__nature_06,final_test,1.0,6.0,V1_A6,5,nature_06,nature_landscape,a desert plain with layered rock formations,1168501572,164
+final_test__V1_A4__r03__animals_05,final_test,1.0,4.0,V1_A4,3,animals_05,animals,a deer at the edge of a wooded clearing,1438928495,165
+final_test__V5_A7__r07__social_07,final_test,5.0,7.0,V5_A7,7,social_07,social_interaction,a pair of visitors looking at an exhibit in a museum,2112922530,166
+final_test__V3_A3__r06__activity_07,final_test,3.0,3.0,V3_A3,6,activity_07,sports_activity,a person practicing yoga in a simple studio,2026953664,167
+final_test__V2_A5__r07__home_08,final_test,2.0,5.0,V2_A5,7,home_08,home_indoor,a staircase and entryway inside a residential building,544118032,168
+final_test__V1_A6__r02__objects_07,final_test,1.0,6.0,V1_A6,2,objects_07,food_objects,a meal served on a plate beside a drinking glass,534950843,169
+final_test__V7_A7__r06__urban_07,final_test,7.0,7.0,V7_A7,6,urban_07,urban_public_space,a neighborhood market street with outdoor displays,2104689367,170
+final_test__V2_A7__r00__travel_03,final_test,2.0,7.0,V2_A7,0,travel_03,travel_transport,an airplane visible beyond an airport terminal window,1804428737,171
+final_test__V5_A7__r01__work_07,final_test,5.0,7.0,V5_A7,1,work_07,work_learning,an engineer inspecting equipment in an industrial room,125596693,172
+final_test__V4_A1__r05__animals_01,final_test,4.0,1.0,V4_A1,5,animals_01,animals,a dog standing in a grassy field near a fence,922178304,173
+final_test__V5_A6__r08__social_03,final_test,5.0,6.0,V5_A6,8,social_03,social_interaction,two neighbors greeting each other beside a residential walkway,1233045555,174
+final_test__V4_A7__r09__animals_04,final_test,4.0,7.0,V4_A7,9,animals_04,animals,a flock of birds gathered beside a shallow lake,1008949073,175
+final_test__V4_A2__r06__home_06,final_test,4.0,2.0,V4_A2,6,home_06,home_indoor,a small home office with a desk and shelves,1726230663,176
+final_test__V7_A3__r06__nature_03,final_test,7.0,3.0,V7_A3,6,nature_03,nature_landscape,a dense forest path extending into the distance,1780389145,177
+final_test__V7_A7__r00__home_02,final_test,7.0,7.0,V7_A7,0,home_02,home_indoor,a bedroom with a neatly made bed and bedside lamp,210424225,178
+final_test__V4_A4__r00__urban_07,final_test,4.0,4.0,V4_A4,0,urban_07,urban_public_space,a neighborhood market street with outdoor displays,219878384,179
+final_test__V3_A1__r09__travel_07,final_test,3.0,1.0,V3_A1,9,travel_07,travel_transport,an empty road passing beneath an overpass,898739379,180
+final_test__V4_A7__r07__urban_06,final_test,4.0,7.0,V4_A7,7,urban_06,urban_public_space,a city bridge crossing a river between buildings,1349404114,181
+final_test__V2_A6__r04__animals_06,final_test,2.0,6.0,V2_A6,4,animals_06,animals,a rabbit near garden plants and a stone path,243610567,182
+final_test__V5_A5__r03__work_07,final_test,5.0,5.0,V5_A5,3,work_07,work_learning,an engineer inspecting equipment in an industrial room,858489272,183
+final_test__V3_A1__r07__social_02,final_test,3.0,1.0,V3_A1,7,social_02,social_interaction,a small group of friends standing together in a public park,591574931,184
+final_test__V2_A1__r06__travel_08,final_test,2.0,1.0,V2_A1,6,travel_08,travel_transport,a small boat crossing a broad lake,1035668312,185
+final_test__V2_A4__r07__objects_03,final_test,2.0,4.0,V2_A4,7,objects_03,food_objects,a bicycle leaning against a brick wall,1185554586,186
+final_test__V6_A7__r09__nature_04,final_test,6.0,7.0,V6_A7,9,nature_04,nature_landscape,an open field beneath a wide sky,1447992717,187
+final_test__V6_A5__r02__social_05,final_test,6.0,5.0,V6_A5,2,social_05,social_interaction,two colleagues speaking beside a conference-room window,2145527839,188
+final_test__V3_A5__r07__work_01,final_test,3.0,5.0,V3_A5,7,work_01,work_learning,a researcher examining materials on a laboratory bench,513490340,189
+final_test__V6_A6__r01__social_01,final_test,6.0,6.0,V6_A6,1,social_01,social_interaction,two adults having a conversation at an outdoor cafe table,968948758,190
+final_test__V3_A6__r09__home_04,final_test,3.0,6.0,V3_A6,9,home_04,home_indoor,a hallway connecting several rooms in a house,1079382907,191
+final_test__V2_A6__r08__nature_01,final_test,2.0,6.0,V2_A6,8,nature_01,nature_landscape,a broad mountain valley viewed from a hillside trail,1888567275,192
+final_test__V4_A1__r04__work_05,final_test,4.0,1.0,V4_A1,4,work_05,work_learning,a craftsperson arranging tools in a workshop,2080602580,193
+final_test__V5_A3__r01__social_06,final_test,5.0,3.0,V5_A3,1,social_06,social_interaction,several people waiting together at a train platform,1699617265,194
+final_test__V4_A6__r08__urban_07,final_test,4.0,6.0,V4_A6,8,urban_07,urban_public_space,a neighborhood market street with outdoor displays,1007916243,195
+final_test__V6_A2__r08__urban_04,final_test,6.0,2.0,V6_A2,8,urban_04,urban_public_space,a subway entrance beside a busy sidewalk,2106931251,196
+final_test__V3_A4__r09__animals_01,final_test,3.0,4.0,V3_A4,9,animals_01,animals,a dog standing in a grassy field near a fence,583899675,197
+final_test__V7_A5__r04__nature_01,final_test,7.0,5.0,V7_A5,4,nature_01,nature_landscape,a broad mountain valley viewed from a hillside trail,1557719400,198
+final_test__V6_A3__r01__home_08,final_test,6.0,3.0,V6_A3,1,home_08,home_indoor,a staircase and entryway inside a residential building,1175777629,199
+final_test__V3_A3__r03__portrait_04,final_test,3.0,3.0,V3_A3,3,portrait_04,individual_portrait,a person reading a book in a softly lit study,1166649569,200
+final_test__V1_A6__r08__travel_08,final_test,1.0,6.0,V1_A6,8,travel_08,travel_transport,a small boat crossing a broad lake,1277081098,201
+final_test__V1_A4__r06__portrait_06,final_test,1.0,4.0,V1_A4,6,portrait_06,individual_portrait,an adult looking across a broad landscape from a viewpoint,545751421,202
+final_test__V6_A1__r05__nature_07,final_test,6.0,1.0,V6_A1,5,nature_07,nature_landscape,a lake surrounded by trees and low hills,449727659,203
+final_test__V6_A6__r09__portrait_04,final_test,6.0,6.0,V6_A6,9,portrait_04,individual_portrait,a person reading a book in a softly lit study,1199935404,204
+final_test__V1_A4__r09__activity_01,final_test,1.0,4.0,V1_A4,9,activity_01,sports_activity,a runner moving along an outdoor track,1469590235,205
+final_test__V6_A3__r06__travel_07,final_test,6.0,3.0,V6_A3,6,travel_07,travel_transport,an empty road passing beneath an overpass,1862910619,206
+final_test__V7_A2__r01__urban_01,final_test,7.0,2.0,V7_A2,1,urban_01,urban_public_space,a downtown intersection with pedestrians and storefronts,980246186,207
+final_test__V2_A4__r05__work_02,final_test,2.0,4.0,V2_A4,5,work_02,work_learning,a teacher standing beside a classroom board,1044406339,208
+final_test__V7_A6__r08__work_06,final_test,7.0,6.0,V7_A6,8,work_06,work_learning,a medical professional walking through a hospital corridor,1315956241,209
+final_test__V3_A3__r01__objects_06,final_test,3.0,3.0,V3_A3,1,objects_06,food_objects,a row of tools arranged on a workshop surface,469132582,210
+final_test__V4_A1__r07__home_08,final_test,4.0,1.0,V4_A1,7,home_08,home_indoor,a staircase and entryway inside a residential building,917327568,211
+final_test__V3_A5__r00__home_05,final_test,3.0,5.0,V3_A5,0,home_05,home_indoor,a dining room with a set table and empty chairs,717804884,212
+final_test__V1_A4__r01__urban_03,final_test,1.0,4.0,V1_A4,1,urban_03,urban_public_space,a narrow city street lined with apartments,1639564280,213
+final_test__V5_A3__r08__home_04,final_test,5.0,3.0,V5_A3,8,home_04,home_indoor,a hallway connecting several rooms in a house,194379197,214
+final_test__V5_A6__r06__portrait_04,final_test,5.0,6.0,V5_A6,6,portrait_04,individual_portrait,a person reading a book in a softly lit study,2104841836,215
+final_test__V7_A6__r01__home_04,final_test,7.0,6.0,V7_A6,1,home_04,home_indoor,a hallway connecting several rooms in a house,337313225,216
+final_test__V5_A6__r01__urban_08,final_test,5.0,6.0,V5_A6,1,urban_08,urban_public_space,a bus stop on a broad avenue during evening light,1478295403,217
+final_test__V1_A1__r07__objects_06,final_test,1.0,1.0,V1_A1,7,objects_06,food_objects,a row of tools arranged on a workshop surface,1397089635,218
+final_test__V1_A7__r03__portrait_03,final_test,1.0,7.0,V1_A7,3,portrait_03,individual_portrait,an older adult walking along a quiet neighborhood sidewalk,1341382219,219
+final_test__V3_A6__r02__social_01,final_test,3.0,6.0,V3_A6,2,social_01,social_interaction,two adults having a conversation at an outdoor cafe table,609196972,220
+final_test__V7_A7__r03__social_04,final_test,7.0,7.0,V7_A7,3,social_04,social_interaction,a family preparing a meal together in a kitchen,1988863844,221
+final_test__V3_A2__r00__work_01,final_test,3.0,2.0,V3_A2,0,work_01,work_learning,a researcher examining materials on a laboratory bench,1766777395,222
+final_test__V7_A1__r00__activity_06,final_test,7.0,1.0,V7_A1,0,activity_06,sports_activity,a basketball player standing on an outdoor court,1601494114,223
+final_test__V5_A2__r05__urban_07,final_test,5.0,2.0,V5_A2,5,urban_07,urban_public_space,a neighborhood market street with outdoor displays,612373772,224
+final_test__V2_A7__r01__urban_04,final_test,2.0,7.0,V2_A7,1,urban_04,urban_public_space,a subway entrance beside a busy sidewalk,760280073,225
+final_test__V3_A5__r06__urban_05,final_test,3.0,5.0,V3_A5,6,urban_05,urban_public_space,an empty parking structure with repeating concrete columns,857855171,226
+final_test__V7_A3__r09__travel_06,final_test,7.0,3.0,V7_A3,9,travel_06,travel_transport,a bicycle rider moving along a riverside path,1774623396,227
+final_test__V3_A3__r04__nature_08,final_test,3.0,3.0,V3_A3,4,nature_08,nature_landscape,a snow-covered landscape with a small stand of trees,897643645,228
+final_test__V5_A2__r02__social_04,final_test,5.0,2.0,V5_A2,2,social_04,social_interaction,a family preparing a meal together in a kitchen,1135206261,229
+final_test__V1_A1__r00__nature_04,final_test,1.0,1.0,V1_A1,0,nature_04,nature_landscape,an open field beneath a wide sky,1805820041,230
+final_test__V5_A6__r07__nature_04,final_test,5.0,6.0,V5_A6,7,nature_04,nature_landscape,an open field beneath a wide sky,367769457,231
+final_test__V2_A7__r03__animals_08,final_test,2.0,7.0,V2_A7,3,animals_08,animals,a fox standing on a forest trail,461089418,232
+final_test__V4_A1__r08__portrait_07,final_test,4.0,1.0,V4_A1,8,portrait_07,individual_portrait,a person standing under a streetlight in the early evening,2140560738,233
+final_test__V2_A5__r02__travel_03,final_test,2.0,5.0,V2_A5,2,travel_03,travel_transport,an airplane visible beyond an airport terminal window,936173403,234
+final_test__V6_A6__r00__nature_02,final_test,6.0,6.0,V6_A6,0,nature_02,nature_landscape,a coastal shoreline with rocks and open water,400509724,235
+final_test__V6_A2__r06__activity_04,final_test,6.0,2.0,V6_A2,6,activity_04,sports_activity,hikers following a marked trail across uneven terrain,1573237013,236
+final_test__V1_A1__r03__travel_07,final_test,1.0,1.0,V1_A1,3,travel_07,travel_transport,an empty road passing beneath an overpass,1588308368,237
+final_test__V7_A1__r06__home_06,final_test,7.0,1.0,V7_A1,6,home_06,home_indoor,a small home office with a desk and shelves,1452785765,238
+final_test__V7_A2__r02__work_03,final_test,7.0,2.0,V7_A2,2,work_03,work_learning,a student studying at a desk with books and a laptop,634652620,239
+final_test__V5_A1__r00__home_04,final_test,5.0,1.0,V5_A1,0,home_04,home_indoor,a hallway connecting several rooms in a house,682108016,240
+final_test__V3_A4__r04__social_05,final_test,3.0,4.0,V3_A4,4,social_05,social_interaction,two colleagues speaking beside a conference-room window,2123611935,241
+final_test__V4_A4__r05__portrait_04,final_test,4.0,4.0,V4_A4,5,portrait_04,individual_portrait,a person reading a book in a softly lit study,1060606352,242
+final_test__V5_A1__r06__urban_07,final_test,5.0,1.0,V5_A1,6,urban_07,urban_public_space,a neighborhood market street with outdoor displays,135491616,243
+final_test__V3_A3__r05__social_06,final_test,3.0,3.0,V3_A3,5,social_06,social_interaction,several people waiting together at a train platform,843332663,244
+final_test__V7_A3__r03__objects_05,final_test,7.0,3.0,V7_A3,3,objects_05,food_objects,a bouquet of flowers in a glass vase on a table,1843131662,245
+final_test__V3_A1__r06__nature_03,final_test,3.0,1.0,V3_A1,6,nature_03,nature_landscape,a dense forest path extending into the distance,1944117482,246
+final_test__V2_A4__r02__activity_02,final_test,2.0,4.0,V2_A4,2,activity_02,sports_activity,two people playing a game of tennis on a public court,1334014615,247
+final_test__V4_A7__r04__social_04,final_test,4.0,7.0,V4_A7,4,social_04,social_interaction,a family preparing a meal together in a kitchen,1511493763,248
+final_test__V1_A1__r04__urban_03,final_test,1.0,1.0,V1_A1,4,urban_03,urban_public_space,a narrow city street lined with apartments,184340842,249
+final_test__V2_A5__r03__urban_01,final_test,2.0,5.0,V2_A5,3,urban_01,urban_public_space,a downtown intersection with pedestrians and storefronts,1865581812,250
+final_test__V4_A5__r02__objects_08,final_test,4.0,5.0,V4_A5,2,objects_08,food_objects,a collection of photographs and letters spread across a desk,1442064222,251
+final_test__V1_A1__r06__animals_05,final_test,1.0,1.0,V1_A1,6,animals_05,animals,a deer at the edge of a wooded clearing,1661849610,252
+final_test__V3_A2__r06__social_08,final_test,3.0,2.0,V3_A2,6,social_08,social_interaction,three classmates working together around a library table,1529861675,253
+final_test__V6_A5__r06__work_04,final_test,6.0,5.0,V6_A5,6,work_04,work_learning,an office worker reviewing documents at a workstation,1603991641,254
+final_test__V5_A4__r01__activity_02,final_test,5.0,4.0,V5_A4,1,activity_02,sports_activity,two people playing a game of tennis on a public court,548260724,255
+final_test__V6_A1__r01__animals_04,final_test,6.0,1.0,V6_A1,1,animals_04,animals,a flock of birds gathered beside a shallow lake,1706098906,256
+final_test__V6_A7__r08__portrait_04,final_test,6.0,7.0,V6_A7,8,portrait_04,individual_portrait,a person reading a book in a softly lit study,1506455899,257
+final_test__V4_A7__r08__work_03,final_test,4.0,7.0,V4_A7,8,work_03,work_learning,a student studying at a desk with books and a laptop,487378311,258
+final_test__V6_A4__r00__home_03,final_test,6.0,4.0,V6_A4,0,home_03,home_indoor,a kitchen counter with utensils and prepared ingredients,1500704899,259
+final_test__V7_A2__r08__social_06,final_test,7.0,2.0,V7_A2,8,social_06,social_interaction,several people waiting together at a train platform,615635964,260
+final_test__V7_A2__r05__home_07,final_test,7.0,2.0,V7_A2,5,home_07,home_indoor,an apartment balcony overlooking nearby buildings,1038381889,261
+final_test__V1_A6__r09__urban_08,final_test,1.0,6.0,V1_A6,9,urban_08,urban_public_space,a bus stop on a broad avenue during evening light,1157038877,262
+final_test__V5_A2__r08__objects_08,final_test,5.0,2.0,V5_A2,8,objects_08,food_objects,a collection of photographs and letters spread across a desk,2063422133,263
+final_test__V2_A6__r07__portrait_08,final_test,2.0,6.0,V2_A6,7,portrait_08,individual_portrait,an adult sitting at a table with a cup and a notebook,1383133764,264
+final_test__V4_A4__r01__work_07,final_test,4.0,4.0,V4_A4,1,work_07,work_learning,an engineer inspecting equipment in an industrial room,751595363,265
+final_test__V5_A3__r07__objects_06,final_test,5.0,3.0,V5_A3,7,objects_06,food_objects,a row of tools arranged on a workshop surface,2082591539,266
+final_test__V3_A7__r03__travel_04,final_test,3.0,7.0,V3_A7,3,travel_04,travel_transport,a ferry approaching a city waterfront,1662418939,267
+final_test__V7_A4__r09__urban_01,final_test,7.0,4.0,V7_A4,9,urban_01,urban_public_space,a downtown intersection with pedestrians and storefronts,1858635921,268
+final_test__V5_A1__r03__social_05,final_test,5.0,1.0,V5_A1,3,social_05,social_interaction,two colleagues speaking beside a conference-room window,1956072294,269
+final_test__V4_A6__r07__travel_01,final_test,4.0,6.0,V4_A6,7,travel_01,travel_transport,a passenger train moving through an open landscape,148753817,270
+final_test__V1_A3__r08__nature_08,final_test,1.0,3.0,V1_A3,8,nature_08,nature_landscape,a snow-covered landscape with a small stand of trees,1643178273,271
+final_test__V5_A4__r09__nature_04,final_test,5.0,4.0,V5_A4,9,nature_04,nature_landscape,an open field beneath a wide sky,856698217,272
+final_test__V7_A4__r06__social_04,final_test,7.0,4.0,V7_A4,6,social_04,social_interaction,a family preparing a meal together in a kitchen,688229894,273
+final_test__V3_A1__r04__home_02,final_test,3.0,1.0,V3_A1,4,home_02,home_indoor,a bedroom with a neatly made bed and bedside lamp,149877388,274
+final_test__V3_A6__r08__objects_04,final_test,3.0,6.0,V3_A6,8,objects_04,food_objects,an old suitcase resting beside a doorway,1356788204,275
+final_test__V4_A2__r08__nature_01,final_test,4.0,2.0,V4_A2,8,nature_01,nature_landscape,a broad mountain valley viewed from a hillside trail,467350128,276
+final_test__V5_A4__r05__animals_07,final_test,5.0,4.0,V5_A4,5,animals_07,animals,several sheep moving across a hillside,595454412,277
+final_test__V2_A7__r09__activity_04,final_test,2.0,7.0,V2_A7,9,activity_04,sports_activity,hikers following a marked trail across uneven terrain,1738873355,278
+final_test__V7_A3__r05__portrait_01,final_test,7.0,3.0,V7_A3,5,portrait_01,individual_portrait,an adult standing beside a window in a simple room,775791670,279
+final_test__V2_A1__r03__nature_02,final_test,2.0,1.0,V2_A1,3,nature_02,nature_landscape,a coastal shoreline with rocks and open water,683950296,280
+final_test__V6_A2__r07__travel_02,final_test,6.0,2.0,V6_A2,7,travel_02,travel_transport,a car traveling along a two-lane rural road,1467287915,281
+final_test__V5_A5__r07__portrait_05,final_test,5.0,5.0,V5_A5,7,portrait_05,individual_portrait,a person pausing beside a doorway before entering a building,353677198,282
+final_test__V2_A7__r07__nature_03,final_test,2.0,7.0,V2_A7,7,nature_03,nature_landscape,a dense forest path extending into the distance,2120898844,283
+final_test__V4_A2__r04__animals_02,final_test,4.0,2.0,V4_A2,4,animals_02,animals,a cat resting beside a window in a home interior,1832520059,284
+final_test__V5_A3__r05__work_06,final_test,5.0,3.0,V5_A3,5,work_06,work_learning,a medical professional walking through a hospital corridor,2000521974,285
+final_test__V2_A4__r01__social_08,final_test,2.0,4.0,V2_A4,1,social_08,social_interaction,three classmates working together around a library table,1319710042,286
+final_test__V6_A4__r04__activity_07,final_test,6.0,4.0,V6_A4,4,activity_07,sports_activity,a person practicing yoga in a simple studio,196208662,287
+final_test__V2_A6__r06__home_08,final_test,2.0,6.0,V2_A6,6,home_08,home_indoor,a staircase and entryway inside a residential building,1664797553,288
+final_test__V1_A5__r09__travel_01,final_test,1.0,5.0,V1_A5,9,travel_01,travel_transport,a passenger train moving through an open landscape,938003632,289
+final_test__V4_A4__r02__animals_07,final_test,4.0,4.0,V4_A4,2,animals_07,animals,several sheep moving across a hillside,1276888793,290
+final_test__V3_A3__r00__animals_02,final_test,3.0,3.0,V3_A3,0,animals_02,animals,a cat resting beside a window in a home interior,33630757,291
+final_test__V7_A7__r09__objects_05,final_test,7.0,7.0,V7_A7,9,objects_05,food_objects,a bouquet of flowers in a glass vase on a table,1335221304,292
+final_test__V1_A2__r06__objects_07,final_test,1.0,2.0,V1_A2,6,objects_07,food_objects,a meal served on a plate beside a drinking glass,558983349,293
+final_test__V4_A3__r09__activity_06,final_test,4.0,3.0,V4_A3,9,activity_06,sports_activity,a basketball player standing on an outdoor court,1219937216,294
+final_test__V2_A3__r08__objects_07,final_test,2.0,3.0,V2_A3,8,objects_07,food_objects,a meal served on a plate beside a drinking glass,1050925358,295
+final_test__V7_A6__r09__animals_06,final_test,7.0,6.0,V7_A6,9,animals_06,animals,a rabbit near garden plants and a stone path,863432463,296
+final_test__V6_A1__r06__social_04,final_test,6.0,1.0,V6_A1,6,social_04,social_interaction,a family preparing a meal together in a kitchen,663116889,297
+final_test__V3_A1__r00__urban_05,final_test,3.0,1.0,V3_A1,0,urban_05,urban_public_space,an empty parking structure with repeating concrete columns,142410366,298
+final_test__V5_A5__r00__activity_07,final_test,5.0,5.0,V5_A5,0,activity_07,sports_activity,a person practicing yoga in a simple studio,631323313,299
+final_test__V7_A2__r06__portrait_05,final_test,7.0,2.0,V7_A2,6,portrait_05,individual_portrait,a person pausing beside a doorway before entering a building,1664581225,300
+final_test__V7_A7__r01__portrait_07,final_test,7.0,7.0,V7_A7,1,portrait_07,individual_portrait,a person standing under a streetlight in the early evening,246247812,301
+final_test__V1_A7__r02__home_01,final_test,1.0,7.0,V1_A7,2,home_01,home_indoor,"a living room with a sofa, table, and large window",2138086788,302
+final_test__V1_A4__r07__nature_04,final_test,1.0,4.0,V1_A4,7,nature_04,nature_landscape,an open field beneath a wide sky,1011869786,303
+final_test__V2_A4__r08__home_03,final_test,2.0,4.0,V2_A4,8,home_03,home_indoor,a kitchen counter with utensils and prepared ingredients,760980143,304
+final_test__V5_A7__r02__animals_03,final_test,5.0,7.0,V5_A7,2,animals_03,animals,a horse moving through an open rural pasture,1735196171,305
+final_test__V2_A1__r05__activity_02,final_test,2.0,1.0,V2_A1,5,activity_02,sports_activity,two people playing a game of tennis on a public court,1578406629,306
+final_test__V3_A4__r01__home_04,final_test,3.0,4.0,V3_A4,1,home_04,home_indoor,a hallway connecting several rooms in a house,1812029,307
+final_test__V1_A7__r06__activity_08,final_test,1.0,7.0,V1_A7,6,activity_08,sports_activity,a climber ascending an indoor climbing wall,498086389,308
+final_test__V3_A2__r08__travel_03,final_test,3.0,2.0,V3_A2,8,travel_03,travel_transport,an airplane visible beyond an airport terminal window,734597606,309
+final_test__V6_A5__r08__objects_05,final_test,6.0,5.0,V6_A5,8,objects_05,food_objects,a bouquet of flowers in a glass vase on a table,1685650369,310
+final_test__V4_A5__r09__urban_01,final_test,4.0,5.0,V4_A5,9,urban_01,urban_public_space,a downtown intersection with pedestrians and storefronts,649753552,311
+final_test__V2_A3__r01__nature_06,final_test,2.0,3.0,V2_A3,1,nature_06,nature_landscape,a desert plain with layered rock formations,735643412,312
+final_test__V3_A5__r09__objects_03,final_test,3.0,5.0,V3_A5,9,objects_03,food_objects,a bicycle leaning against a brick wall,1127297552,313
+final_test__V2_A2__r04__activity_01,final_test,2.0,2.0,V2_A2,4,activity_01,sports_activity,a runner moving along an outdoor track,669308350,314
+final_test__V7_A1__r03__work_03,final_test,7.0,1.0,V7_A1,3,work_03,work_learning,a student studying at a desk with books and a laptop,2124558672,315
+final_test__V6_A1__r07__activity_05,final_test,6.0,1.0,V6_A1,7,activity_05,sports_activity,a cyclist riding on a paved road through open countryside,1537139465,316
+final_test__V5_A7__r09__travel_05,final_test,5.0,7.0,V5_A7,9,travel_05,travel_transport,travelers carrying bags through a railway station,1388451215,317
+final_test__V6_A6__r04__urban_02,final_test,6.0,6.0,V6_A6,4,urban_02,urban_public_space,a public square surrounded by mid-rise buildings,1918614201,318
+final_test__V5_A4__r08__portrait_02,final_test,5.0,4.0,V5_A4,8,portrait_02,individual_portrait,a young adult seated on a bench in an open plaza,1567837015,319
+final_test__V6_A3__r05__activity_01,final_test,6.0,3.0,V6_A3,5,activity_01,sports_activity,a runner moving along an outdoor track,841419192,320
+final_test__V2_A6__r05__objects_02,final_test,2.0,6.0,V2_A6,5,objects_02,food_objects,a single chair positioned in the center of an unfurnished room,639901234,321
+final_test__V6_A3__r07__urban_01,final_test,6.0,3.0,V6_A3,7,urban_01,urban_public_space,a downtown intersection with pedestrians and storefronts,350171171,322
+final_test__V1_A4__r05__home_04,final_test,1.0,4.0,V1_A4,5,home_04,home_indoor,a hallway connecting several rooms in a house,1807587240,323
+final_test__V4_A7__r05__activity_06,final_test,4.0,7.0,V4_A7,5,activity_06,sports_activity,a basketball player standing on an outdoor court,941501373,324
+final_test__V4_A1__r06__objects_06,final_test,4.0,1.0,V4_A1,6,objects_06,food_objects,a row of tools arranged on a workshop surface,339353722,325
+final_test__V2_A2__r09__objects_03,final_test,2.0,2.0,V2_A2,9,objects_03,food_objects,a bicycle leaning against a brick wall,519041817,326
+final_test__V5_A5__r04__animals_03,final_test,5.0,5.0,V5_A5,4,animals_03,animals,a horse moving through an open rural pasture,332108188,327
+final_test__V3_A6__r03__activity_08,final_test,3.0,6.0,V3_A6,3,activity_08,sports_activity,a climber ascending an indoor climbing wall,1849463802,328
+final_test__V6_A5__r07__animals_03,final_test,6.0,5.0,V6_A5,7,animals_03,animals,a horse moving through an open rural pasture,195209041,329
+final_test__V6_A4__r02__nature_08,final_test,6.0,4.0,V6_A4,2,nature_08,nature_landscape,a snow-covered landscape with a small stand of trees,91795666,330
+final_test__V1_A3__r09__social_06,final_test,1.0,3.0,V1_A3,9,social_06,social_interaction,several people waiting together at a train platform,1128275061,331
+final_test__V7_A6__r02__portrait_08,final_test,7.0,6.0,V7_A6,2,portrait_08,individual_portrait,an adult sitting at a table with a cup and a notebook,1582105861,332
+final_test__V2_A4__r03__travel_02,final_test,2.0,4.0,V2_A4,3,travel_02,travel_transport,a car traveling along a two-lane rural road,1731725697,333
+final_test__V4_A7__r01__home_05,final_test,4.0,7.0,V4_A7,1,home_05,home_indoor,a dining room with a set table and empty chairs,364127504,334
+final_test__V7_A1__r04__animals_02,final_test,7.0,1.0,V7_A1,4,animals_02,animals,a cat resting beside a window in a home interior,1519587828,335
+final_test__V6_A1__r08__travel_05,final_test,6.0,1.0,V6_A1,8,travel_05,travel_transport,travelers carrying bags through a railway station,2029135309,336
+final_test__V4_A6__r00__animals_01,final_test,4.0,6.0,V4_A6,0,animals_01,animals,a dog standing in a grassy field near a fence,57780673,337
+final_test__V6_A4__r09__objects_01,final_test,6.0,4.0,V6_A4,9,objects_01,food_objects,"a table holding fruit, bread, and simple ceramic dishes",1534549869,338
+final_test__V7_A4__r03__home_06,final_test,7.0,4.0,V7_A4,3,home_06,home_indoor,a small home office with a desk and shelves,1673775642,339
+final_test__V2_A2__r03__social_01,final_test,2.0,2.0,V2_A2,3,social_01,social_interaction,two adults having a conversation at an outdoor cafe table,1303085301,340
+final_test__V4_A3__r04__objects_01,final_test,4.0,3.0,V4_A3,4,objects_01,food_objects,"a table holding fruit, bread, and simple ceramic dishes",1801335420,341
+final_test__V1_A1__r02__activity_07,final_test,1.0,1.0,V1_A1,2,activity_07,sports_activity,a person practicing yoga in a simple studio,1522034217,342
+final_test__V6_A4__r03__social_06,final_test,6.0,4.0,V6_A4,3,social_06,social_interaction,several people waiting together at a train platform,1668137339,343
+final_test__V5_A2__r01__nature_07,final_test,5.0,2.0,V5_A2,1,nature_07,nature_landscape,a lake surrounded by trees and low hills,896247382,344
+final_test__V2_A2__r06__urban_03,final_test,2.0,2.0,V2_A2,6,urban_03,urban_public_space,a narrow city street lined with apartments,494272875,345
+final_test__V7_A4__r04__portrait_03,final_test,7.0,4.0,V7_A4,4,portrait_03,individual_portrait,an older adult walking along a quiet neighborhood sidewalk,2037479128,346
+final_test__V2_A5__r01__activity_06,final_test,2.0,5.0,V2_A5,1,activity_06,sports_activity,a basketball player standing on an outdoor court,1801109866,347
+final_test__V3_A7__r06__animals_03,final_test,3.0,7.0,V3_A7,6,animals_03,animals,a horse moving through an open rural pasture,78168340,348
+final_test__V2_A4__r04__urban_07,final_test,2.0,4.0,V2_A4,4,urban_07,urban_public_space,a neighborhood market street with outdoor displays,1805198149,349
+final_test__V6_A2__r02__home_07,final_test,6.0,2.0,V6_A2,2,home_07,home_indoor,an apartment balcony overlooking nearby buildings,1241755798,350
+final_test__V3_A4__r07__urban_08,final_test,3.0,4.0,V3_A4,7,urban_08,urban_public_space,a bus stop on a broad avenue during evening light,1037935170,351
+final_test__V5_A2__r00__portrait_03,final_test,5.0,2.0,V5_A2,0,portrait_03,individual_portrait,an older adult walking along a quiet neighborhood sidewalk,1769787218,352
+final_test__V7_A6__r05__activity_05,final_test,7.0,6.0,V7_A6,5,activity_05,sports_activity,a cyclist riding on a paved road through open countryside,133006111,353
+final_test__V3_A1__r03__objects_03,final_test,3.0,1.0,V3_A1,3,objects_03,food_objects,a bicycle leaning against a brick wall,17957656,354
+final_test__V2_A7__r06__portrait_01,final_test,2.0,7.0,V2_A7,6,portrait_01,individual_portrait,an adult standing beside a window in a simple room,318700914,355
+final_test__V1_A7__r05__social_01,final_test,1.0,7.0,V1_A7,5,social_01,social_interaction,two adults having a conversation at an outdoor cafe table,246401233,356
+final_test__V2_A7__r05__home_06,final_test,2.0,7.0,V2_A7,5,home_06,home_indoor,a small home office with a desk and shelves,1251685358,357
+final_test__V5_A3__r04__urban_04,final_test,5.0,3.0,V5_A3,4,urban_04,urban_public_space,a subway entrance beside a busy sidewalk,938827053,358
+final_test__V1_A6__r06__social_07,final_test,1.0,6.0,V1_A6,6,social_07,social_interaction,a pair of visitors looking at an exhibit in a museum,211959520,359
+final_test__V4_A1__r00__social_05,final_test,4.0,1.0,V4_A1,0,social_05,social_interaction,two colleagues speaking beside a conference-room window,111162035,360
+final_test__V3_A7__r09__portrait_02,final_test,3.0,7.0,V3_A7,9,portrait_02,individual_portrait,a young adult seated on a bench in an open plaza,1340193459,361
+final_test__V5_A5__r08__nature_03,final_test,5.0,5.0,V5_A5,8,nature_03,nature_landscape,a dense forest path extending into the distance,325235471,362
+final_test__V1_A2__r03__urban_02,final_test,1.0,2.0,V1_A2,3,urban_02,urban_public_space,a public square surrounded by mid-rise buildings,1237285107,363
+final_test__V4_A6__r06__activity_07,final_test,4.0,6.0,V4_A6,6,activity_07,sports_activity,a person practicing yoga in a simple studio,345024089,364
+final_test__V7_A2__r03__animals_04,final_test,7.0,2.0,V7_A2,3,animals_04,animals,a flock of birds gathered beside a shallow lake,219286682,365
+final_test__V5_A6__r04__objects_04,final_test,5.0,6.0,V5_A6,4,objects_04,food_objects,an old suitcase resting beside a doorway,1384546722,366
+final_test__V5_A7__r05__portrait_05,final_test,5.0,7.0,V5_A7,5,portrait_05,individual_portrait,a person pausing beside a doorway before entering a building,1460347197,367
+final_test__V3_A1__r08__activity_05,final_test,3.0,1.0,V3_A1,8,activity_05,sports_activity,a cyclist riding on a paved road through open countryside,1613226543,368
+final_test__V6_A1__r00__work_02,final_test,6.0,1.0,V6_A1,0,work_02,work_learning,a teacher standing beside a classroom board,494728396,369
+final_test__V7_A3__r01__work_04,final_test,7.0,3.0,V7_A3,1,work_04,work_learning,an office worker reviewing documents at a workstation,73102090,370
+final_test__V5_A3__r00__nature_08,final_test,5.0,3.0,V5_A3,0,nature_08,nature_landscape,a snow-covered landscape with a small stand of trees,857677276,371
+final_test__V4_A3__r07__nature_01,final_test,4.0,3.0,V4_A3,7,nature_01,nature_landscape,a broad mountain valley viewed from a hillside trail,475709881,372
+final_test__V1_A3__r03__work_03,final_test,1.0,3.0,V1_A3,3,work_03,work_learning,a student studying at a desk with books and a laptop,1882070839,373
+final_test__V4_A7__r06__travel_08,final_test,4.0,7.0,V4_A7,6,travel_08,travel_transport,a small boat crossing a broad lake,1610306849,374
+final_test__V6_A5__r05__urban_06,final_test,6.0,5.0,V6_A5,5,urban_06,urban_public_space,a city bridge crossing a river between buildings,596942201,375
+final_test__V6_A7__r05__animals_06,final_test,6.0,7.0,V6_A7,5,animals_06,animals,a rabbit near garden plants and a stone path,1179714994,376
+final_test__V3_A3__r09__work_02,final_test,3.0,3.0,V3_A3,9,work_02,work_learning,a teacher standing beside a classroom board,990895406,377
+final_test__V2_A3__r02__social_01,final_test,2.0,3.0,V2_A3,2,social_01,social_interaction,two adults having a conversation at an outdoor cafe table,96965608,378
+final_test__V6_A3__r09__animals_07,final_test,6.0,3.0,V6_A3,9,animals_07,animals,several sheep moving across a hillside,1882919349,379
+final_test__V5_A6__r05__home_04,final_test,5.0,6.0,V5_A6,5,home_04,home_indoor,a hallway connecting several rooms in a house,1373335092,380
+final_test__V2_A6__r02__urban_06,final_test,2.0,6.0,V2_A6,2,urban_06,urban_public_space,a city bridge crossing a river between buildings,625794461,381
+final_test__V7_A6__r00__objects_05,final_test,7.0,6.0,V7_A6,0,objects_05,food_objects,a bouquet of flowers in a glass vase on a table,960434504,382
+final_test__V3_A7__r04__urban_04,final_test,3.0,7.0,V3_A7,4,urban_04,urban_public_space,a subway entrance beside a busy sidewalk,1319518241,383
+final_test__V1_A5__r02__animals_01,final_test,1.0,5.0,V1_A5,2,animals_01,animals,a dog standing in a grassy field near a fence,1925873837,384
+final_test__V4_A7__r00__objects_04,final_test,4.0,7.0,V4_A7,0,objects_04,food_objects,an old suitcase resting beside a doorway,1139531807,385
+final_test__V2_A3__r07__animals_04,final_test,2.0,3.0,V2_A3,7,animals_04,animals,a flock of birds gathered beside a shallow lake,1088623470,386
+final_test__V4_A5__r04__portrait_03,final_test,4.0,5.0,V4_A5,4,portrait_03,individual_portrait,an older adult walking along a quiet neighborhood sidewalk,227416483,387
+final_test__V3_A6__r04__travel_01,final_test,3.0,6.0,V3_A6,4,travel_01,travel_transport,a passenger train moving through an open landscape,158254222,388
+final_test__V1_A2__r05__animals_08,final_test,1.0,2.0,V1_A2,5,animals_08,animals,a fox standing on a forest trail,972176920,389
+final_test__V6_A6__r02__activity_06,final_test,6.0,6.0,V6_A6,2,activity_06,sports_activity,a basketball player standing on an outdoor court,703506300,390
+final_test__V6_A3__r04__social_08,final_test,6.0,3.0,V6_A3,4,social_08,social_interaction,three classmates working together around a library table,1460519543,391
+final_test__V1_A3__r02__urban_02,final_test,1.0,3.0,V1_A3,2,urban_02,urban_public_space,a public square surrounded by mid-rise buildings,347870264,392
+final_test__V5_A1__r04__activity_04,final_test,5.0,1.0,V5_A1,4,activity_04,sports_activity,hikers following a marked trail across uneven terrain,1474454056,393
+final_test__V5_A3__r09__portrait_03,final_test,5.0,3.0,V5_A3,9,portrait_03,individual_portrait,an older adult walking along a quiet neighborhood sidewalk,1530363808,394
+final_test__V4_A2__r01__travel_01,final_test,4.0,2.0,V4_A2,1,travel_01,travel_transport,a passenger train moving through an open landscape,561559913,395
+final_test__V3_A7__r08__home_08,final_test,3.0,7.0,V3_A7,8,home_08,home_indoor,a staircase and entryway inside a residential building,1571953607,396
+final_test__V2_A1__r04__social_03,final_test,2.0,1.0,V2_A1,4,social_03,social_interaction,two neighbors greeting each other beside a residential walkway,1501144840,397
+final_test__V6_A4__r07__work_01,final_test,6.0,4.0,V6_A4,7,work_01,work_learning,a researcher examining materials on a laboratory bench,1442131344,398
+final_test__V7_A1__r05__objects_05,final_test,7.0,1.0,V7_A1,5,objects_05,food_objects,a bouquet of flowers in a glass vase on a table,901125719,399
+final_test__V1_A4__r02__work_08,final_test,1.0,4.0,V1_A4,2,work_08,work_learning,a librarian organizing books along a shelf,1848102814,400
+final_test__V1_A3__r05__objects_03,final_test,1.0,3.0,V1_A3,5,objects_03,food_objects,a bicycle leaning against a brick wall,219438722,401
+final_test__V3_A7__r02__activity_07,final_test,3.0,7.0,V3_A7,2,activity_07,sports_activity,a person practicing yoga in a simple studio,642154979,402
+final_test__V1_A7__r09__work_02,final_test,1.0,7.0,V1_A7,9,work_02,work_learning,a teacher standing beside a classroom board,1971777506,403
+final_test__V3_A2__r04__portrait_06,final_test,3.0,2.0,V3_A2,4,portrait_06,individual_portrait,an adult looking across a broad landscape from a viewpoint,1978456941,404
+final_test__V4_A1__r03__urban_04,final_test,4.0,1.0,V4_A1,3,urban_04,urban_public_space,a subway entrance beside a busy sidewalk,1171734298,405
+final_test__V1_A2__r00__social_04,final_test,1.0,2.0,V1_A2,0,social_04,social_interaction,a family preparing a meal together in a kitchen,1648708957,406
+final_test__V3_A2__r03__home_05,final_test,3.0,2.0,V3_A2,3,home_05,home_indoor,a dining room with a set table and empty chairs,308733635,407
+final_test__V6_A6__r05__work_04,final_test,6.0,6.0,V6_A6,5,work_04,work_learning,an office worker reviewing documents at a workstation,812337292,408
+final_test__V2_A3__r05__urban_04,final_test,2.0,3.0,V2_A3,5,urban_04,urban_public_space,a subway entrance beside a busy sidewalk,1155323195,409
+final_test__V1_A4__r00__travel_02,final_test,1.0,4.0,V1_A4,0,travel_02,travel_transport,a car traveling along a two-lane rural road,1877385209,410
+final_test__V7_A4__r00__work_06,final_test,7.0,4.0,V7_A4,0,work_06,work_learning,a medical professional walking through a hospital corridor,1981348310,411
+final_test__V6_A7__r01__activity_02,final_test,6.0,7.0,V6_A7,1,activity_02,sports_activity,two people playing a game of tennis on a public court,1136114825,412
+final_test__V4_A6__r09__work_04,final_test,4.0,6.0,V4_A6,9,work_04,work_learning,an office worker reviewing documents at a workstation,1434585530,413
+final_test__V2_A4__r09__portrait_07,final_test,2.0,4.0,V2_A4,9,portrait_07,individual_portrait,a person standing under a streetlight in the early evening,1944345807,414
+final_test__V4_A3__r01__urban_07,final_test,4.0,3.0,V4_A3,1,urban_07,urban_public_space,a neighborhood market street with outdoor displays,1350145387,415
+final_test__V5_A2__r06__work_08,final_test,5.0,2.0,V5_A2,6,work_08,work_learning,a librarian organizing books along a shelf,1904033317,416
+final_test__V5_A5__r05__objects_03,final_test,5.0,5.0,V5_A5,5,objects_03,food_objects,a bicycle leaning against a brick wall,1878644849,417
+final_test__V3_A5__r01__portrait_07,final_test,3.0,5.0,V3_A5,1,portrait_07,individual_portrait,a person standing under a streetlight in the early evening,418113979,418
+final_test__V5_A4__r03__urban_03,final_test,5.0,4.0,V5_A4,3,urban_03,urban_public_space,a narrow city street lined with apartments,1231745287,419
+final_test__V4_A6__r01__objects_01,final_test,4.0,6.0,V4_A6,1,objects_01,food_objects,"a table holding fruit, bread, and simple ceramic dishes",1276525192,420
+final_test__V5_A1__r02__nature_04,final_test,5.0,1.0,V5_A1,2,nature_04,nature_landscape,an open field beneath a wide sky,95178225,421
+final_test__V3_A3__r07__travel_07,final_test,3.0,3.0,V3_A3,7,travel_07,travel_transport,an empty road passing beneath an overpass,2056397663,422
+final_test__V6_A6__r07__objects_01,final_test,6.0,6.0,V6_A6,7,objects_01,food_objects,"a table holding fruit, bread, and simple ceramic dishes",2050769019,423
+final_test__V3_A1__r02__animals_03,final_test,3.0,1.0,V3_A1,2,animals_03,animals,a horse moving through an open rural pasture,677013622,424
+final_test__V3_A2__r05__nature_01,final_test,3.0,2.0,V3_A2,5,nature_01,nature_landscape,a broad mountain valley viewed from a hillside trail,994483257,425
+final_test__V2_A2__r08__animals_05,final_test,2.0,2.0,V2_A2,8,animals_05,animals,a deer at the edge of a wooded clearing,153650995,426
+final_test__V6_A7__r03__urban_08,final_test,6.0,7.0,V6_A7,3,urban_08,urban_public_space,a bus stop on a broad avenue during evening light,128328685,427
+final_test__V6_A3__r03__nature_06,final_test,6.0,3.0,V6_A3,3,nature_06,nature_landscape,a desert plain with layered rock formations,783408981,428
+final_test__V3_A5__r03__social_02,final_test,3.0,5.0,V3_A5,3,social_02,social_interaction,a small group of friends standing together in a public park,1681786000,429
+final_test__V1_A3__r04__animals_06,final_test,1.0,3.0,V1_A3,4,animals_06,animals,a rabbit near garden plants and a stone path,1204537879,430
+final_test__V7_A4__r01__animals_07,final_test,7.0,4.0,V7_A4,1,animals_07,animals,several sheep moving across a hillside,1155457995,431
+final_test__V3_A2__r02__objects_08,final_test,3.0,2.0,V3_A2,2,objects_08,food_objects,a collection of photographs and letters spread across a desk,249042970,432
+final_test__V7_A7__r07__work_04,final_test,7.0,7.0,V7_A7,7,work_04,work_learning,an office worker reviewing documents at a workstation,1119524684,433
+final_test__V6_A5__r04__travel_08,final_test,6.0,5.0,V6_A5,4,travel_08,travel_transport,a small boat crossing a broad lake,547322940,434
+final_test__V4_A4__r09__travel_06,final_test,4.0,4.0,V4_A4,9,travel_06,travel_transport,a bicycle rider moving along a riverside path,357135280,435
+final_test__V3_A4__r00__objects_06,final_test,3.0,4.0,V3_A4,0,objects_06,food_objects,a row of tools arranged on a workshop surface,1926844614,436
+final_test__V7_A4__r07__activity_07,final_test,7.0,4.0,V7_A4,7,activity_07,sports_activity,a person practicing yoga in a simple studio,1796397249,437
+final_test__V3_A7__r00__nature_06,final_test,3.0,7.0,V3_A7,0,nature_06,nature_landscape,a desert plain with layered rock formations,938533297,438
+final_test__V7_A5__r06__activity_01,final_test,7.0,5.0,V7_A5,6,activity_01,sports_activity,a runner moving along an outdoor track,337980741,439
+final_test__V7_A5__r08__urban_03,final_test,7.0,5.0,V7_A5,8,urban_03,urban_public_space,a narrow city street lined with apartments,1523957438,440
+final_test__V1_A3__r06__home_03,final_test,1.0,3.0,V1_A3,6,home_03,home_indoor,a kitchen counter with utensils and prepared ingredients,1729846218,441
+final_test__V7_A7__r02__nature_04,final_test,7.0,7.0,V7_A7,2,nature_04,nature_landscape,an open field beneath a wide sky,1419914400,442
+final_test__V3_A2__r01__animals_05,final_test,3.0,2.0,V3_A2,1,animals_05,animals,a deer at the edge of a wooded clearing,851697112,443
+final_test__V2_A1__r01__home_07,final_test,2.0,1.0,V2_A1,1,home_07,home_indoor,an apartment balcony overlooking nearby buildings,773464765,444
+final_test__V4_A2__r02__urban_05,final_test,4.0,2.0,V4_A2,2,urban_05,urban_public_space,an empty parking structure with repeating concrete columns,1818855057,445
+final_test__V4_A4__r06__nature_05,final_test,4.0,4.0,V4_A4,6,nature_05,nature_landscape,a waterfall descending into a wooded basin,1080371064,446
+final_test__V5_A4__r04__work_08,final_test,5.0,4.0,V5_A4,4,work_08,work_learning,a librarian organizing books along a shelf,1133793409,447
+final_test__V1_A5__r04__home_01,final_test,1.0,5.0,V1_A5,4,home_01,home_indoor,"a living room with a sofa, table, and large window",1188714305,448
+final_test__V7_A4__r05__nature_03,final_test,7.0,4.0,V7_A4,5,nature_03,nature_landscape,a dense forest path extending into the distance,1930277801,449
+final_test__V6_A5__r01__nature_04,final_test,6.0,5.0,V6_A5,1,nature_04,nature_landscape,an open field beneath a wide sky,2113273517,450
+final_test__V6_A7__r04__work_04,final_test,6.0,7.0,V6_A7,4,work_04,work_learning,an office worker reviewing documents at a workstation,1786635583,451
+final_test__V7_A5__r00__animals_02,final_test,7.0,5.0,V7_A5,0,animals_02,animals,a cat resting beside a window in a home interior,690865076,452
+final_test__V3_A3__r02__home_04,final_test,3.0,3.0,V3_A3,2,home_04,home_indoor,a hallway connecting several rooms in a house,1677851338,453
+final_test__V5_A4__r02__travel_07,final_test,5.0,4.0,V5_A4,2,travel_07,travel_transport,an empty road passing beneath an overpass,1533389427,454
+final_test__V7_A7__r08__animals_05,final_test,7.0,7.0,V7_A7,8,animals_05,animals,a deer at the edge of a wooded clearing,2131151256,455
+final_test__V2_A3__r03__activity_03,final_test,2.0,3.0,V2_A3,3,activity_03,sports_activity,a swimmer moving through an indoor pool lane,1942553841,456
+final_test__V2_A6__r03__work_05,final_test,2.0,6.0,V2_A6,3,work_05,work_learning,a craftsperson arranging tools in a workshop,1952918930,457
+final_test__V1_A7__r00__animals_03,final_test,1.0,7.0,V1_A7,0,animals_03,animals,a horse moving through an open rural pasture,913606782,458
+final_test__V7_A3__r08__activity_05,final_test,7.0,3.0,V7_A3,8,activity_05,sports_activity,a cyclist riding on a paved road through open countryside,805542873,459
+final_test__V5_A7__r08__activity_08,final_test,5.0,7.0,V5_A7,8,activity_08,sports_activity,a climber ascending an indoor climbing wall,571309702,460
+final_test__V3_A3__r08__urban_03,final_test,3.0,3.0,V3_A3,8,urban_03,urban_public_space,a narrow city street lined with apartments,84421593,461
+final_test__V3_A6__r07__animals_07,final_test,3.0,6.0,V3_A6,7,animals_07,animals,several sheep moving across a hillside,1250493432,462
+final_test__V1_A3__r00__activity_01,final_test,1.0,3.0,V1_A3,0,activity_01,sports_activity,a runner moving along an outdoor track,25629819,463
+final_test__V1_A1__r05__work_01,final_test,1.0,1.0,V1_A1,5,work_01,work_learning,a researcher examining materials on a laboratory bench,1601639689,464
+final_test__V2_A1__r07__urban_07,final_test,2.0,1.0,V2_A1,7,urban_07,urban_public_space,a neighborhood market street with outdoor displays,929368151,465
+final_test__V2_A2__r00__home_07,final_test,2.0,2.0,V2_A2,0,home_07,home_indoor,an apartment balcony overlooking nearby buildings,1587655953,466
+final_test__V6_A7__r00__social_07,final_test,6.0,7.0,V6_A7,0,social_07,social_interaction,a pair of visitors looking at an exhibit in a museum,1536155434,467
+final_test__V5_A7__r03__objects_06,final_test,5.0,7.0,V5_A7,3,objects_06,food_objects,a row of tools arranged on a workshop surface,1892485521,468
+final_test__V3_A6__r06__work_08,final_test,3.0,6.0,V3_A6,6,work_08,work_learning,a librarian organizing books along a shelf,1191632591,469
+final_test__V5_A2__r03__activity_01,final_test,5.0,2.0,V5_A2,3,activity_01,sports_activity,a runner moving along an outdoor track,1707543786,470
+final_test__V1_A7__r08__urban_06,final_test,1.0,7.0,V1_A7,8,urban_06,urban_public_space,a city bridge crossing a river between buildings,432170681,471
+final_test__V4_A5__r05__nature_01,final_test,4.0,5.0,V4_A5,5,nature_01,nature_landscape,a broad mountain valley viewed from a hillside trail,1686045409,472
+final_test__V6_A7__r06__objects_02,final_test,6.0,7.0,V6_A7,6,objects_02,food_objects,a single chair positioned in the center of an unfurnished room,2059998933,473
+final_test__V4_A3__r02__work_02,final_test,4.0,3.0,V4_A3,2,work_02,work_learning,a teacher standing beside a classroom board,646126099,474
+final_test__V3_A1__r05__portrait_05,final_test,3.0,1.0,V3_A1,5,portrait_05,individual_portrait,a person pausing beside a doorway before entering a building,1489135822,475
+final_test__V1_A3__r01__travel_02,final_test,1.0,3.0,V1_A3,1,travel_02,travel_transport,a car traveling along a two-lane rural road,1383129397,476
+final_test__V3_A6__r00__portrait_04,final_test,3.0,6.0,V3_A6,0,portrait_04,individual_portrait,a person reading a book in a softly lit study,1181860713,477
+final_test__V6_A7__r07__home_03,final_test,6.0,7.0,V6_A7,7,home_03,home_indoor,a kitchen counter with utensils and prepared ingredients,429428960,478
+final_test__V7_A4__r08__travel_01,final_test,7.0,4.0,V7_A4,8,travel_01,travel_transport,a passenger train moving through an open landscape,19716729,479
+final_test__V4_A5__r01__animals_03,final_test,4.0,5.0,V4_A5,1,animals_03,animals,a horse moving through an open rural pasture,748156661,480
+final_test__V4_A1__r09__nature_02,final_test,4.0,1.0,V4_A1,9,nature_02,nature_landscape,a coastal shoreline with rocks and open water,1776752166,481
+final_test__V7_A4__r02__objects_04,final_test,7.0,4.0,V7_A4,2,objects_04,food_objects,an old suitcase resting beside a doorway,524160626,482
+final_test__V2_A1__r02__portrait_01,final_test,2.0,1.0,V2_A1,2,portrait_01,individual_portrait,an adult standing beside a window in a simple room,1245719544,483
+final_test__V1_A1__r09__portrait_03,final_test,1.0,1.0,V1_A1,9,portrait_03,individual_portrait,an older adult walking along a quiet neighborhood sidewalk,818493555,484
+final_test__V3_A5__r04__activity_03,final_test,3.0,5.0,V3_A5,4,activity_03,sports_activity,a swimmer moving through an indoor pool lane,268092614,485
+final_test__V6_A3__r02__portrait_02,final_test,6.0,3.0,V6_A3,2,portrait_02,individual_portrait,a young adult seated on a bench in an open plaza,1925140374,486
+final_test__V1_A5__r05__portrait_02,final_test,1.0,5.0,V1_A5,5,portrait_02,individual_portrait,a young adult seated on a bench in an open plaza,1093961256,487
+final_test__V7_A3__r07__social_07,final_test,7.0,3.0,V7_A3,7,social_07,social_interaction,a pair of visitors looking at an exhibit in a museum,2053900550,488
+final_test__V6_A2__r04__nature_08,final_test,6.0,2.0,V6_A2,4,nature_08,nature_landscape,a snow-covered landscape with a small stand of trees,106537319,489

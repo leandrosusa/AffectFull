@@ -1,0 +1,9 @@
+generator,reference,comparison,wins_ref,wins_comparison,exact_mcnemar_p,holm_p
+sdxl,optimized_bandit,one_shot,17,0,1.52587890625e-05,6.103515625e-05
+sdxl,optimized_bandit,unchanged_retry,7,7,1.0,1.0
+sdxl,optimized_bandit,rule_based,6,7,1.0,1.0
+sdxl,optimized_bandit,equal_weight_bandit,4,4,1.0,1.0
+zimage_replication,optimized_bandit,one_shot,10,0,0.001953125,0.0078125
+zimage_replication,optimized_bandit,unchanged_retry,6,6,1.0,1.0
+zimage_replication,optimized_bandit,rule_based,7,2,0.1796875,0.5390625
+zimage_replication,optimized_bandit,equal_weight_bandit,5,3,0.7265625,1.0

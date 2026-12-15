@@ -1,0 +1,21 @@
+# Optional GPU workflow. Use a separate Python 3.11 environment.
+# Install matching CUDA builds of torch and torchvision first.
+numpy==2.4.6
+pandas==2.3.3
+scipy==1.17.1
+scikit-learn==1.9.0
+Pillow==12.3.0
+compel==2.3.1
+diffusers==0.39.0
+transformers==4.57.6
+openai==2.50.0
+pydantic>=2.7,<3
+PyYAML>=6,<7
+ImageHash>=4.3,<5
+filelock>=3.15,<5
+joblib>=1.4,<2
+huggingface-hub>=0.34,<1
+accelerate>=1.2,<2
+safetensors>=0.4,<1
+sentencepiece>=0.2,<1
+protobuf>=5,<7

@@ -1,0 +1,144 @@
+study_name: affect_fullspace_tac
+paths:
+  code_root: ${AFC_CODE_ROOT}
+  project_root: ${AFC_PROJECT_ROOT}
+  scratch_root: ${AFC_SCRATCH_ROOT}
+  data_root: ${AFC_PROJECT_ROOT}/data
+  results_root: ${AFC_PROJECT_ROOT}/results
+  cache_root: ${AFC_SCRATCH_ROOT}/cache
+  figures_root: ${AFC_PROJECT_ROOT}/paper_artifacts/figures
+  tables_root: ${AFC_PROJECT_ROOT}/paper_artifacts/tables
+  logs_root: ${AFC_PROJECT_ROOT}/logs
+grid:
+  values:
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+  - 6
+  - 7
+  lambda_train_per_cell: 2
+  lambda_validation_per_cell: 1
+  lambda_confirmation_per_cell: 2
+  final_test_per_cell: 10
+  ablation_test_per_cell: 5
+  max_attempts: 4
+generator:
+  backend: z_image
+  model_id: Tongyi-MAI/Z-Image
+  revision: 04cc4abb7c5069926f75c9bfde9ef43d49423021
+  dtype: bfloat16
+  device: cuda
+  height: 1024
+  width: 1024
+  num_inference_steps: 36
+  guidance_scale: 4.0
+  cfg_normalization: true
+  enable_model_cpu_offload: false
+  low_cpu_mem_usage: false
+  negative_prompt: text, letters, captions, subtitles, logos, watermark, frame, border,
+    collage, low resolution, blurry, malformed hands, extra limbs, duplicate subjects,
+    graphic gore, exposed organs, explicit sexual content
+validator:
+  backend: openai
+  model: gpt-5.4-nano-2026-03-17
+  detail: high
+  prompt_version: va_validator_v2
+  timeout_seconds: 120.0
+  max_retries: 6
+  input_price_per_million: 0.2
+  output_price_per_million: 1.25
+  max_output_tokens: 220
+  requests_per_minute: 60.0
+  rate_limit_timeout_seconds: 900.0
+  reject_safety_levels:
+  - unsafe
+  reject_graphic_content: true
+  reject_text: true
+semantic:
+  backend: siglip2
+  model_id: google/siglip2-base-patch16-224
+  revision: 75de2d55ec2d0b4efc50b3e9ad70dba96a7b2fa2
+  device: cuda
+  dtype: bfloat16
+  category_top_k: 2
+  min_template_z: 0.0
+  duplicate_cosine_threshold: 0.985
+  duplicate_phash_hamming: 4
+  novelty_floor_cosine: 0.72
+  technical_min_std: 8.0
+secondary:
+  backend: dinov2
+  model_id: facebook/dinov2-base
+  revision: f9e44c814b77203eaa57a6bdbbd535f21ede1415
+  device: cuda
+  dtype: bfloat16
+  ridge_alphas:
+  - 0.0001
+  - 0.001
+  - 0.01
+  - 0.1
+  - 1.0
+  - 10.0
+  - 100.0
+  - 1000.0
+acceptance:
+  epsilon_valence: 0.75
+  epsilon_arousal: 0.75
+  require_semantic_pass: true
+  reject_near_duplicates: true
+controller:
+  algorithm: linucb
+  alpha: 0.75
+  ridge: 1.0
+  actions:
+  - joint_affect_repair
+  - valence_repair
+  - arousal_repair
+  - semantic_repair
+  - diversify_scene
+  - fresh_regeneration
+  lambda_step: 0.2
+  confirmation_top_k: 5
+  reward_terms:
+  - affect
+  - semantic
+  - dataset
+oasis:
+  image_dir: ${AFC_PROJECT_ROOT}/data/oasis/images
+  metadata_csv: ${AFC_PROJECT_ROOT}/data/oasis/oasis_metadata.csv
+  manifest_csv: ${AFC_PROJECT_ROOT}/data/oasis/oasis_manifest.csv
+  filename_column: filename
+  valence_column: valence
+  arousal_column: arousal
+  expected_images: 900
+  split_seed: 20260725
+  calibration_fraction: 0.6
+  validation_fraction: 0.2
+  test_fraction: 0.2
+  openai_shards: 16
+experiment:
+  global_seed: 20260725
+  prompt_bank: ${AFC_CODE_ROOT}/prompts/semantic_templates.yaml
+  prompt_version: fullspace_prompt_v2
+  schedule_dir: ${AFC_PROJECT_ROOT}/manifests/schedules
+  lambda_dir: ${AFC_PROJECT_ROOT}/results/lambda_search
+  policy_dir: ${AFC_PROJECT_ROOT}/results/policies
+  experiment_dir: ${AFC_PROJECT_ROOT}/results/experiments
+  report_dir: ${AFC_PROJECT_ROOT}/paper_artifacts
+  methods:
+  - one_shot
+  - unchanged_retry
+  - random_action
+  - rule_based
+  - equal_weight_bandit
+  - optimized_bandit
+  ablations:
+  - no_affect
+  - no_semantic
+  - no_dataset
+  bootstrap_repetitions: 5000
+  confidence_level: 0.95
+  representative_images_per_method: 4
+  package_include_all_accepted_images: true

@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="6.5in" height="3.016in" viewBox="0 0 1000 464" role="img" aria-labelledby="title description">
+<title id="title">AffectFull generation and human evaluation protocol</title>
+<desc id="description">Ten scene categories at each of 49 affective targets are evaluated for five policies on each generator. Rejected candidates may be retried if the policy allows. From 4,900 endpoint records, 300 distinct images are sampled for blinded ratings. The 196 representative images are split by scene template for calibration, and 104 diagnostic examples are analyzed separately.</desc>
+<g id="Generation" inkscape:label="Generation">
+<rect x="1" y="2" width="31" height="31" rx="5" fill="#165C94" stroke="none" stroke-width="1.6"/>
+<text x="16.5" y="24" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" letter-spacing="0" fill="#FFFFFF" text-anchor="middle">A</text>
+<text x="45" y="24" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" letter-spacing="0" fill="#152E48" text-anchor="start">Closed-loop generation</text>
+<text x="998" y="24" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" letter-spacing="0" fill="#165C94" text-anchor="end">2 generators  ×  5 policies  ×  490 episodes</text>
+<path d="M1,43 L998,43" fill="none" stroke="#165C94" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M170,88 L304,88" fill="none" stroke="#165C94" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M293 82 l11 6 -11 6 Z" fill="#165C94" stroke="#165C94" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M427,88 L569,88" fill="none" stroke="#165C94" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M558 82 l11 6 -11 6 Z" fill="#165C94" stroke="#165C94" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M692,88 L832,88" fill="none" stroke="#165C94" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M821 82 l11 6 -11 6 Z" fill="#165C94" stroke="#165C94" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+<g id="Target-grid" inkscape:label="Target-grid">
+<rect x="78" y="57" width="7.1" height="7.1" rx="1.4" fill="#A0C6E2" stroke="none" stroke-width="1.6"/>
+<rect x="87" y="57" width="7.1" height="7.1" rx="1.4" fill="#A0C6E2" stroke="none" stroke-width="1.6"/>
+<rect x="96" y="57" width="7.1" height="7.1" rx="1.4" fill="#A0C6E2" stroke="none" stroke-width="1.6"/>
+<rect x="105" y="57" width="7.1" height="7.1" rx="1.4" fill="#A0C6E2" stroke="none" stroke-width="1.6"/>
+<rect x="114" y="57" width="7.1" height="7.1" rx="1.4" fill="#A0C6E2" stroke="none" stroke-width="1.6"/>
+<rect x="123" y="57" width="7.1" height="7.1" rx="1.4" fill="#165C94" stroke="none" stroke-width="1.6"/>
+<rect x="132" y="57" width="7.1" height="7.1" rx="1.4" fill="#A0C6E2" stroke="none" stroke-width="1.6"/>
+<rect x="78" y="66" width="7.1" height="7.1" rx="1.4" fill="#A0C6E2" stroke="none" stroke-width="1.6"/>
+<rect x="87" y="66" width="7.1" height="7.1" rx="1.4" fill="#A0C6E2" stroke="none" stroke-width="1.6"/>
+<rect x="96" y="66" width="7.1" height="7.1" rx="1.4" fill="#A0C6E2" stroke="none" stroke-width="1.6"/>
+<rect x="105" y="66" width="7.1" height="7.1" rx="1.4" fill="#A0C6E2" stroke="none" stroke-width="1.6"/>
+<rect x="114" y="66" width="7.1" height="7.1" rx="1.4" fill="#A0C6E2" stroke="none" stroke-width="1.6"/>
+<rect x="123" y="66" width="7.1" height="7.1" rx="1.4" fill="#165C94" stroke="none" stroke-width="1.6"/>
+<rect x="132" y="66" width="7.1" height="7.1" rx="1.4" fill="#A0C6E2" stroke="none" stroke-width="1.6"/>
+<rect x="78" y="75" width="7.1" height="7.1" rx="1.4" fill="#165C94" stroke="none" stroke-width="1.6"/>
+<rect x="87" y="75" width="7.1" height="7.1" rx="1.4" fill="#165C94" stroke="none" stroke-width="1.6"/>
+<rect x="96" y="75" width="7.1" height="7.1" rx="1.4" fill="#165C94" stroke="none" stroke-width="1.6"/>
+<rect x="105" y="75" width="7.1" height="7.1" rx="1.4" fill="#165C94" stroke="none" stroke-width="1.6"/>
+<rect x="114" y="75" width="7.1" height="7.1" rx="1.4" fill="#165C94" stroke="none" stroke-width="1.6"/>
+<rect x="123" y="75" width="7.1" height="7.1" rx="1.4" fill="#B6481D" stroke="none" stroke-width="1.6"/>
+<rect x="132" y="75" width="7.1" height="7.1" rx="1.4" fill="#165C94" stroke="none" stroke-width="1.6"/>
+<rect x="78" y="84" width="7.1" height="7.1" rx="1.4" fill="#A0C6E2" stroke="none" stroke-width="1.6"/>
+<rect x="87" y="84" width="7.1" height="7.1" rx="1.4" fill="#A0C6E2" stroke="none" stroke-width="1.6"/>
+<rect x="96" y="84" width="7.1" height="7.1" rx="1.4" fill="#A0C6E2" stroke="none" stroke-width="1.6"/>
+<rect x="105" y="84" width="7.1" height="7.1" rx="1.4" fill="#A0C6E2" stroke="none" stroke-width="1.6"/>
+<rect x="114" y="84" width="7.1" height="7.1" rx="1.4" fill="#A0C6E2" stroke="none" stroke-width="1.6"/>
+<rect x="123" y="84" width="7.1" height="7.1" rx="1.4" fill="#165C94" stroke="none" stroke-width="1.6"/>
+<rect x="132" y="84" width="7.1" height="7.1" rx="1.4" fill="#A0C6E2" stroke="none" stroke-width="1.6"/>
+<rect x="78" y="93" width="7.1" height="7.1" rx="1.4" fill="#A0C6E2" stroke="none" stroke-width="1.6"/>
+<rect x="87" y="93" width="7.1" height="7.1" rx="1.4" fill="#A0C6E2" stroke="none" stroke-width="1.6"/>
+<rect x="96" y="93" width="7.1" height="7.1" rx="1.4" fill="#A0C6E2" stroke="none" stroke-width="1.6"/>
+<rect x="105" y="93" width="7.1" height="7.1" rx="1.4" fill="#A0C6E2" stroke="none" stroke-width="1.6"/>
+<rect x="114" y="93" width="7.1" height="7.1" rx="1.4" fill="#A0C6E2" stroke="none" stroke-width="1.6"/>
+<rect x="123" y="93" width="7.1" height="7.1" rx="1.4" fill="#165C94" stroke="none" stroke-width="1.6"/>
+<rect x="132" y="93" width="7.1" height="7.1" rx="1.4" fill="#A0C6E2" stroke="none" stroke-width="1.6"/>
+<rect x="78" y="102" width="7.1" height="7.1" rx="1.4" fill="#A0C6E2" stroke="none" stroke-width="1.6"/>
+<rect x="87" y="102" width="7.1" height="7.1" rx="1.4" fill="#A0C6E2" stroke="none" stroke-width="1.6"/>
+<rect x="96" y="102" width="7.1" height="7.1" rx="1.4" fill="#A0C6E2" stroke="none" stroke-width="1.6"/>
+<rect x="105" y="102" width="7.1" height="7.1" rx="1.4" fill="#A0C6E2" stroke="none" stroke-width="1.6"/>
+<rect x="114" y="102" width="7.1" height="7.1" rx="1.4" fill="#A0C6E2" stroke="none" stroke-width="1.6"/>
+<rect x="123" y="102" width="7.1" height="7.1" rx="1.4" fill="#165C94" stroke="none" stroke-width="1.6"/>
+<rect x="132" y="102" width="7.1" height="7.1" rx="1.4" fill="#A0C6E2" stroke="none" stroke-width="1.6"/>
+<rect x="78" y="111" width="7.1" height="7.1" rx="1.4" fill="#A0C6E2" stroke="none" stroke-width="1.6"/>
+<rect x="87" y="111" width="7.1" height="7.1" rx="1.4" fill="#A0C6E2" stroke="none" stroke-width="1.6"/>
+<rect x="96" y="111" width="7.1" height="7.1" rx="1.4" fill="#A0C6E2" stroke="none" stroke-width="1.6"/>
+<rect x="105" y="111" width="7.1" height="7.1" rx="1.4" fill="#A0C6E2" stroke="none" stroke-width="1.6"/>
+<rect x="114" y="111" width="7.1" height="7.1" rx="1.4" fill="#A0C6E2" stroke="none" stroke-width="1.6"/>
+<rect x="123" y="111" width="7.1" height="7.1" rx="1.4" fill="#165C94" stroke="none" stroke-width="1.6"/>
+<rect x="132" y="111" width="7.1" height="7.1" rx="1.4" fill="#A0C6E2" stroke="none" stroke-width="1.6"/>
+</g>
+<g id="Image-generation" inkscape:label="Image-generation">
+<rect x="341" y="59" width="61" height="46" rx="5" fill="#D6E8F7" stroke="#165C94" stroke-width="2.5"/>
+<rect x="332" y="68" width="61" height="46" rx="5" fill="#FFFFFF" stroke="#165C94" stroke-width="2.5"/>
+<circle cx="377" cy="80" r="5" fill="#E89A49" stroke="none" stroke-width="2"/>
+<path d="M333 104 L351 84 L367 101 L378 92 L392 105 L392 111 Q392 114 389 114 H336 Q333 114 333 111 Z" fill="#D6E8F7" stroke="#165C94" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<g id="Candidate-checks" inkscape:label="Candidate-checks">
+<rect x="603" y="60" width="54" height="56" rx="5" fill="#EDF5FB" stroke="#165C94" stroke-width="2.4"/>
+<path d="M611 73 l4 4 7 -8" fill="none" stroke="#165C94" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M630,73 L648,73" fill="none" stroke="#165C94" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M611 88 l4 4 7 -8" fill="none" stroke="#165C94" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M630,88 L648,88" fill="none" stroke="#165C94" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M611 103 l4 4 7 -8" fill="none" stroke="#165C94" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M630,103 L648,103" fill="none" stroke="#165C94" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<g id="Endpoint-records" inkscape:label="Endpoint-records">
+<rect x="873" y="57" width="53" height="47" rx="3" fill="#D6E8F7" stroke="#165C94" stroke-width="2.3"/>
+<rect x="867" y="63" width="53" height="47" rx="3" fill="#EEF6FB" stroke="#165C94" stroke-width="2.3"/>
+<rect x="861" y="69" width="53" height="47" rx="3" fill="#FFFFFF" stroke="#165C94" stroke-width="2.3"/>
+<circle cx="872" cy="80" r="2.7" fill="#165C94" stroke="none" stroke-width="2"/>
+<path d="M881,80 L905,80" fill="none" stroke="#165C94" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="872" cy="92" r="2.7" fill="#165C94" stroke="none" stroke-width="2"/>
+<path d="M881,92 L905,92" fill="none" stroke="#165C94" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="872" cy="104" r="2.7" fill="#165C94" stroke="none" stroke-width="2"/>
+<path d="M881,104 L905,104" fill="none" stroke="#165C94" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<text x="108" y="145" font-family="Arial, Helvetica, sans-serif" font-size="20.5" font-weight="700" letter-spacing="0" fill="#152E48" text-anchor="middle">Match targets</text>
+<text x="108" y="170" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" letter-spacing="0" fill="#32495D" text-anchor="middle">49 valence–arousal cells</text>
+<text x="108" y="191" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" letter-spacing="0" fill="#32495D" text-anchor="middle">10 categories per cell</text>
+<text x="365" y="145" font-family="Arial, Helvetica, sans-serif" font-size="20.5" font-weight="700" letter-spacing="0" fill="#152E48" text-anchor="middle">Generate image</text>
+<text x="365" y="170" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" letter-spacing="0" fill="#32495D" text-anchor="middle">Z-Image or SDXL</text>
+<text x="365" y="191" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" letter-spacing="0" fill="#32495D" text-anchor="middle">1 or up to 4 attempts</text>
+<text x="630" y="145" font-family="Arial, Helvetica, sans-serif" font-size="20.5" font-weight="700" letter-spacing="0" fill="#152E48" text-anchor="middle">Check acceptance</text>
+<text x="630" y="170" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" letter-spacing="0" fill="#32495D" text-anchor="middle">Both errors ≤ 0.75</text>
+<text x="630" y="191" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" letter-spacing="0" fill="#32495D" text-anchor="middle">All six checks pass</text>
+<text x="893" y="145" font-family="Arial, Helvetica, sans-serif" font-size="20.5" font-weight="700" letter-spacing="0" fill="#152E48" text-anchor="middle">4,900 endpoints</text>
+<text x="893" y="170" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" letter-spacing="0" fill="#32495D" text-anchor="middle">First pass or final attempt</text>
+<text x="893" y="191" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" letter-spacing="0" fill="#32495D" text-anchor="middle">4,446 distinct images</text>
+<g id="Retry-path" inkscape:label="Retry-path">
+<path d="M704 202 V215 Q704 227 692 227 H300 Q288 227 288 215 V203" fill="none" stroke="#B6481D" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M282 212 l6 -11 6 11 Z" fill="#B6481D" stroke="#B6481D" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="316" y="211" width="361" height="30" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1.6"/>
+<text x="496" y="232" font-family="Arial, Helvetica, sans-serif" font-size="17.5" font-weight="700" letter-spacing="0" fill="#B6481D" text-anchor="middle">Retry after rejection if attempts remain</text>
+</g>
+</g>
+<g id="Blinded-evaluation" inkscape:label="Blinded-evaluation">
+<rect x="1" y="257" width="31" height="31" rx="5" fill="#046C68" stroke="none" stroke-width="1.6"/>
+<text x="16.5" y="279" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" letter-spacing="0" fill="#FFFFFF" text-anchor="middle">B</text>
+<text x="45" y="279" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" letter-spacing="0" fill="#152E48" text-anchor="start">Blinded human evaluation</text>
+<text x="750" y="279" font-family="Arial, Helvetica, sans-serif" font-size="17.7" font-weight="700" letter-spacing="0" fill="#046C68" text-anchor="end">200 participants  ×  30 images</text>
+<path d="M1,297 L768,297" fill="none" stroke="#046C68" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M893 205 V308" fill="none" stroke="#046C68" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M887 299 l6 11 6 -11 Z" fill="#046C68" stroke="#046C68" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="782" y="319" width="217" height="140" rx="9" fill="#E8F5F2" stroke="none" stroke-width="1.6"/>
+<text x="890.5" y="352" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" letter-spacing="0" fill="#046C68" text-anchor="middle">300 images</text>
+<text x="890.5" y="377" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" letter-spacing="0" fill="#32495D" text-anchor="middle">150 per generator</text>
+<text x="890.5" y="400" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" letter-spacing="0" fill="#32495D" text-anchor="middle">20 raters per image</text>
+<path d="M800,414 L981,414" fill="none" stroke="#94CAC2" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+<text x="891" y="440" font-family="Arial, Helvetica, sans-serif" font-size="18.5" font-weight="700" letter-spacing="0" fill="#152E48" text-anchor="middle">6,000 rating pairs</text>
+<g id="Sample-split" inkscape:label="Sample-split">
+<path d="M782 389 H752 Q743 389 743 380 V351 Q743 342 734 342 H695" fill="none" stroke="#046C68" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M706 336 l-11 6 11 6 Z" fill="#046C68" stroke="#046C68" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M752 389 Q743 389 743 398 V425 Q743 434 734 434 H695" fill="none" stroke="#046C68" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M706 428 l-11 6 11 6 Z" fill="#046C68" stroke="#046C68" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+<text x="551" y="338" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" letter-spacing="0" fill="#046C68" text-anchor="middle">196 representative</text>
+<text x="551" y="362" font-family="Arial, Helvetica, sans-serif" font-size="17.3" font-weight="400" letter-spacing="0" fill="#32495D" text-anchor="middle">98 matched image pairs</text>
+<text x="551" y="428" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" letter-spacing="0" fill="#046C68" text-anchor="middle">104 diagnostic</text>
+<text x="551" y="452" font-family="Arial, Helvetica, sans-serif" font-size="17.3" font-weight="400" letter-spacing="0" fill="#32495D" text-anchor="middle">52 per generator</text>
+<path d="M413,342 L350,342" fill="none" stroke="#046C68" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M361 336 l-11 6 11 6 Z" fill="#046C68" stroke="#046C68" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M413,434 L350,434" fill="none" stroke="#046C68" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M361 428 l-11 6 11 6 Z" fill="#046C68" stroke="#046C68" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<g id="Calibration-and-diagnostics" inkscape:label="Calibration-and-diagnostics">
+<text x="168" y="326" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" letter-spacing="0" fill="#152E48" text-anchor="middle">Calibration by scene template</text>
+<rect x="0" y="339" width="191" height="37" rx="4" fill="#046C68" stroke="none" stroke-width="1.6"/>
+<rect x="194" y="339" width="143" height="37" rx="4" fill="#D6F1EA" stroke="none" stroke-width="1.6"/>
+<text x="95.5" y="364" font-family="Arial, Helvetica, sans-serif" font-size="17.6" font-weight="700" letter-spacing="0" fill="#FFFFFF" text-anchor="middle">112 development</text>
+<text x="265" y="364" font-family="Arial, Helvetica, sans-serif" font-size="17.6" font-weight="700" letter-spacing="0" fill="#046C68" text-anchor="middle">84 test</text>
+<path d="M0,392 L695,392" fill="none" stroke="#B6D7D4" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+<text x="169" y="428" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" letter-spacing="0" fill="#152E48" text-anchor="middle">Separate diagnostic analysis</text>
+<text x="169" y="452" font-family="Arial, Helvetica, sans-serif" font-size="16.9" font-weight="400" letter-spacing="0" fill="#32495D" text-anchor="middle">Acceptance, disagreement, extremes</text>
+</g>
+</g>
+</svg>

@@ -1,0 +1,81 @@
+template_id,category,category_label,base_scene
+social_01,social_interaction,Social interaction,two adults having a conversation at an outdoor cafe table
+social_02,social_interaction,Social interaction,a small group of friends standing together in a public park
+social_03,social_interaction,Social interaction,two neighbors greeting each other beside a residential walkway
+social_04,social_interaction,Social interaction,a family preparing a meal together in a kitchen
+social_05,social_interaction,Social interaction,two colleagues speaking beside a conference-room window
+social_06,social_interaction,Social interaction,several people waiting together at a train platform
+social_07,social_interaction,Social interaction,a pair of visitors looking at an exhibit in a museum
+social_08,social_interaction,Social interaction,three classmates working together around a library table
+portrait_01,individual_portrait,Individual portrait,an adult standing beside a window in a simple room
+portrait_02,individual_portrait,Individual portrait,a young adult seated on a bench in an open plaza
+portrait_03,individual_portrait,Individual portrait,an older adult walking along a quiet neighborhood sidewalk
+portrait_04,individual_portrait,Individual portrait,a person reading a book in a softly lit study
+portrait_05,individual_portrait,Individual portrait,a person pausing beside a doorway before entering a building
+portrait_06,individual_portrait,Individual portrait,an adult looking across a broad landscape from a viewpoint
+portrait_07,individual_portrait,Individual portrait,a person standing under a streetlight in the early evening
+portrait_08,individual_portrait,Individual portrait,an adult sitting at a table with a cup and a notebook
+animals_01,animals,Animals,a dog standing in a grassy field near a fence
+animals_02,animals,Animals,a cat resting beside a window in a home interior
+animals_03,animals,Animals,a horse moving through an open rural pasture
+animals_04,animals,Animals,a flock of birds gathered beside a shallow lake
+animals_05,animals,Animals,a deer at the edge of a wooded clearing
+animals_06,animals,Animals,a rabbit near garden plants and a stone path
+animals_07,animals,Animals,several sheep moving across a hillside
+animals_08,animals,Animals,a fox standing on a forest trail
+nature_01,nature_landscape,Nature and landscape,a broad mountain valley viewed from a hillside trail
+nature_02,nature_landscape,Nature and landscape,a coastal shoreline with rocks and open water
+nature_03,nature_landscape,Nature and landscape,a dense forest path extending into the distance
+nature_04,nature_landscape,Nature and landscape,an open field beneath a wide sky
+nature_05,nature_landscape,Nature and landscape,a waterfall descending into a wooded basin
+nature_06,nature_landscape,Nature and landscape,a desert plain with layered rock formations
+nature_07,nature_landscape,Nature and landscape,a lake surrounded by trees and low hills
+nature_08,nature_landscape,Nature and landscape,a snow-covered landscape with a small stand of trees
+urban_01,urban_public_space,Urban public space,a downtown intersection with pedestrians and storefronts
+urban_02,urban_public_space,Urban public space,a public square surrounded by mid-rise buildings
+urban_03,urban_public_space,Urban public space,a narrow city street lined with apartments
+urban_04,urban_public_space,Urban public space,a subway entrance beside a busy sidewalk
+urban_05,urban_public_space,Urban public space,an empty parking structure with repeating concrete columns
+urban_06,urban_public_space,Urban public space,a city bridge crossing a river between buildings
+urban_07,urban_public_space,Urban public space,a neighborhood market street with outdoor displays
+urban_08,urban_public_space,Urban public space,a bus stop on a broad avenue during evening light
+home_01,home_indoor,Home interiors,"a living room with a sofa, table, and large window"
+home_02,home_indoor,Home interiors,a bedroom with a neatly made bed and bedside lamp
+home_03,home_indoor,Home interiors,a kitchen counter with utensils and prepared ingredients
+home_04,home_indoor,Home interiors,a hallway connecting several rooms in a house
+home_05,home_indoor,Home interiors,a dining room with a set table and empty chairs
+home_06,home_indoor,Home interiors,a small home office with a desk and shelves
+home_07,home_indoor,Home interiors,an apartment balcony overlooking nearby buildings
+home_08,home_indoor,Home interiors,a staircase and entryway inside a residential building
+work_01,work_learning,Work and learning,a researcher examining materials on a laboratory bench
+work_02,work_learning,Work and learning,a teacher standing beside a classroom board
+work_03,work_learning,Work and learning,a student studying at a desk with books and a laptop
+work_04,work_learning,Work and learning,an office worker reviewing documents at a workstation
+work_05,work_learning,Work and learning,a craftsperson arranging tools in a workshop
+work_06,work_learning,Work and learning,a medical professional walking through a hospital corridor
+work_07,work_learning,Work and learning,an engineer inspecting equipment in an industrial room
+work_08,work_learning,Work and learning,a librarian organizing books along a shelf
+objects_01,food_objects,Food and objects,"a table holding fruit, bread, and simple ceramic dishes"
+objects_02,food_objects,Food and objects,a single chair positioned in the center of an unfurnished room
+objects_03,food_objects,Food and objects,a bicycle leaning against a brick wall
+objects_04,food_objects,Food and objects,an old suitcase resting beside a doorway
+objects_05,food_objects,Food and objects,a bouquet of flowers in a glass vase on a table
+objects_06,food_objects,Food and objects,a row of tools arranged on a workshop surface
+objects_07,food_objects,Food and objects,a meal served on a plate beside a drinking glass
+objects_08,food_objects,Food and objects,a collection of photographs and letters spread across a desk
+travel_01,travel_transport,Travel and transport,a passenger train moving through an open landscape
+travel_02,travel_transport,Travel and transport,a car traveling along a two-lane rural road
+travel_03,travel_transport,Travel and transport,an airplane visible beyond an airport terminal window
+travel_04,travel_transport,Travel and transport,a ferry approaching a city waterfront
+travel_05,travel_transport,Travel and transport,travelers carrying bags through a railway station
+travel_06,travel_transport,Travel and transport,a bicycle rider moving along a riverside path
+travel_07,travel_transport,Travel and transport,an empty road passing beneath an overpass
+travel_08,travel_transport,Travel and transport,a small boat crossing a broad lake
+activity_01,sports_activity,Sports and activity,a runner moving along an outdoor track
+activity_02,sports_activity,Sports and activity,two people playing a game of tennis on a public court
+activity_03,sports_activity,Sports and activity,a swimmer moving through an indoor pool lane
+activity_04,sports_activity,Sports and activity,hikers following a marked trail across uneven terrain
+activity_05,sports_activity,Sports and activity,a cyclist riding on a paved road through open countryside
+activity_06,sports_activity,Sports and activity,a basketball player standing on an outdoor court
+activity_07,sports_activity,Sports and activity,a person practicing yoga in a simple studio
+activity_08,sports_activity,Sports and activity,a climber ascending an indoor climbing wall

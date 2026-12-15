@@ -1,0 +1,11 @@
+generator,method,primary_accepted,also_secondary,fraction
+sdxl,equal_weight_bandit,42,19,0.4523809523809524
+sdxl,one_shot,25,13,0.52
+sdxl,optimized_bandit,42,18,0.42857142857142855
+sdxl,rule_based,43,20,0.46511627906976744
+sdxl,unchanged_retry,42,20,0.47619047619047616
+zimage_replication,equal_weight_bandit,42,17,0.40476190476190477
+zimage_replication,one_shot,34,13,0.38235294117647056
+zimage_replication,optimized_bandit,44,18,0.4090909090909091
+zimage_replication,rule_based,39,15,0.38461538461538464
+zimage_replication,unchanged_retry,44,16,0.36363636363636365

@@ -1,0 +1,19 @@
+{
+  "lambda_id": "L005",
+  "lambda_affect": 0.0,
+  "lambda_semantic": 1.0,
+  "lambda_dataset": 0.0,
+  "n_episodes": 98,
+  "macro_hit_rate": 0.09183673469387756,
+  "macro_hit_se": 0.03472887390588799,
+  "overall_hit_rate": 0.09183673469387756,
+  "mean_final_distance": 0.42225342945311634,
+  "mean_attempts": 3.7857142857142856,
+  "mean_cost_usd": 0.001469125,
+  "mean_gpu_seconds": 116.16995180093943,
+  "mean_semantic_score": 0.9758687614663719,
+  "accepted_occupancy": 0.14285714285714285,
+  "selection_rule": "one-SE macro hit rate, then minimum API cost, then distance",
+  "best_macro_hit_rate": 0.09183673469387756,
+  "eligibility_cutoff": 0.057107860787989566
+}

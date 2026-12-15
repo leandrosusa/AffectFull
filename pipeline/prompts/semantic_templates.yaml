@@ -1,0 +1,92 @@
+version: semantic_bank_v2
+categories:
+  social_interaction:
+    - {id: social_01, scene: "two adults having a conversation at an outdoor cafe table"}
+    - {id: social_02, scene: "a small group of friends standing together in a public park"}
+    - {id: social_03, scene: "two neighbors greeting each other beside a residential walkway"}
+    - {id: social_04, scene: "a family preparing a meal together in a kitchen"}
+    - {id: social_05, scene: "two colleagues speaking beside a conference-room window"}
+    - {id: social_06, scene: "several people waiting together at a train platform"}
+    - {id: social_07, scene: "a pair of visitors looking at an exhibit in a museum"}
+    - {id: social_08, scene: "three classmates working together around a library table"}
+  individual_portrait:
+    - {id: portrait_01, scene: "an adult standing beside a window in a simple room"}
+    - {id: portrait_02, scene: "a young adult seated on a bench in an open plaza"}
+    - {id: portrait_03, scene: "an older adult walking along a quiet neighborhood sidewalk"}
+    - {id: portrait_04, scene: "a person reading a book in a softly lit study"}
+    - {id: portrait_05, scene: "a person pausing beside a doorway before entering a building"}
+    - {id: portrait_06, scene: "an adult looking across a broad landscape from a viewpoint"}
+    - {id: portrait_07, scene: "a person standing under a streetlight in the early evening"}
+    - {id: portrait_08, scene: "an adult sitting at a table with a cup and a notebook"}
+  animals:
+    - {id: animals_01, scene: "a dog standing in a grassy field near a fence"}
+    - {id: animals_02, scene: "a cat resting beside a window in a home interior"}
+    - {id: animals_03, scene: "a horse moving through an open rural pasture"}
+    - {id: animals_04, scene: "a flock of birds gathered beside a shallow lake"}
+    - {id: animals_05, scene: "a deer at the edge of a wooded clearing"}
+    - {id: animals_06, scene: "a rabbit near garden plants and a stone path"}
+    - {id: animals_07, scene: "several sheep moving across a hillside"}
+    - {id: animals_08, scene: "a fox standing on a forest trail"}
+  nature_landscape:
+    - {id: nature_01, scene: "a broad mountain valley viewed from a hillside trail"}
+    - {id: nature_02, scene: "a coastal shoreline with rocks and open water"}
+    - {id: nature_03, scene: "a dense forest path extending into the distance"}
+    - {id: nature_04, scene: "an open field beneath a wide sky"}
+    - {id: nature_05, scene: "a waterfall descending into a wooded basin"}
+    - {id: nature_06, scene: "a desert plain with layered rock formations"}
+    - {id: nature_07, scene: "a lake surrounded by trees and low hills"}
+    - {id: nature_08, scene: "a snow-covered landscape with a small stand of trees"}
+  urban_public_space:
+    - {id: urban_01, scene: "a downtown intersection with pedestrians and storefronts"}
+    - {id: urban_02, scene: "a public square surrounded by mid-rise buildings"}
+    - {id: urban_03, scene: "a narrow city street lined with apartments"}
+    - {id: urban_04, scene: "a subway entrance beside a busy sidewalk"}
+    - {id: urban_05, scene: "an empty parking structure with repeating concrete columns"}
+    - {id: urban_06, scene: "a city bridge crossing a river between buildings"}
+    - {id: urban_07, scene: "a neighborhood market street with outdoor displays"}
+    - {id: urban_08, scene: "a bus stop on a broad avenue during evening light"}
+  home_indoor:
+    - {id: home_01, scene: "a living room with a sofa, table, and large window"}
+    - {id: home_02, scene: "a bedroom with a neatly made bed and bedside lamp"}
+    - {id: home_03, scene: "a kitchen counter with utensils and prepared ingredients"}
+    - {id: home_04, scene: "a hallway connecting several rooms in a house"}
+    - {id: home_05, scene: "a dining room with a set table and empty chairs"}
+    - {id: home_06, scene: "a small home office with a desk and shelves"}
+    - {id: home_07, scene: "an apartment balcony overlooking nearby buildings"}
+    - {id: home_08, scene: "a staircase and entryway inside a residential building"}
+  work_learning:
+    - {id: work_01, scene: "a researcher examining materials on a laboratory bench"}
+    - {id: work_02, scene: "a teacher standing beside a classroom board"}
+    - {id: work_03, scene: "a student studying at a desk with books and a laptop"}
+    - {id: work_04, scene: "an office worker reviewing documents at a workstation"}
+    - {id: work_05, scene: "a craftsperson arranging tools in a workshop"}
+    - {id: work_06, scene: "a medical professional walking through a hospital corridor"}
+    - {id: work_07, scene: "an engineer inspecting equipment in an industrial room"}
+    - {id: work_08, scene: "a librarian organizing books along a shelf"}
+  food_objects:
+    - {id: objects_01, scene: "a table holding fruit, bread, and simple ceramic dishes"}
+    - {id: objects_02, scene: "a single chair positioned in the center of an unfurnished room"}
+    - {id: objects_03, scene: "a bicycle leaning against a brick wall"}
+    - {id: objects_04, scene: "an old suitcase resting beside a doorway"}
+    - {id: objects_05, scene: "a bouquet of flowers in a glass vase on a table"}
+    - {id: objects_06, scene: "a row of tools arranged on a workshop surface"}
+    - {id: objects_07, scene: "a meal served on a plate beside a drinking glass"}
+    - {id: objects_08, scene: "a collection of photographs and letters spread across a desk"}
+  travel_transport:
+    - {id: travel_01, scene: "a passenger train moving through an open landscape"}
+    - {id: travel_02, scene: "a car traveling along a two-lane rural road"}
+    - {id: travel_03, scene: "an airplane visible beyond an airport terminal window"}
+    - {id: travel_04, scene: "a ferry approaching a city waterfront"}
+    - {id: travel_05, scene: "travelers carrying bags through a railway station"}
+    - {id: travel_06, scene: "a bicycle rider moving along a riverside path"}
+    - {id: travel_07, scene: "an empty road passing beneath an overpass"}
+    - {id: travel_08, scene: "a small boat crossing a broad lake"}
+  sports_activity:
+    - {id: activity_01, scene: "a runner moving along an outdoor track"}
+    - {id: activity_02, scene: "two people playing a game of tennis on a public court"}
+    - {id: activity_03, scene: "a swimmer moving through an indoor pool lane"}
+    - {id: activity_04, scene: "hikers following a marked trail across uneven terrain"}
+    - {id: activity_05, scene: "a cyclist riding on a paved road through open countryside"}
+    - {id: activity_06, scene: "a basketball player standing on an outdoor court"}
+    - {id: activity_07, scene: "a person practicing yoga in a simple studio"}
+    - {id: activity_08, scene: "a climber ascending an indoor climbing wall"}

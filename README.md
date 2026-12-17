@@ -6,6 +6,8 @@ Leandros Stefanopoulos and Aggelos K. Katsaggelos · Northwestern University
 
 Can an image generator depict a scene with a requested level of pleasantness and activation? AffectFull separates three questions. Can the judge assign a score near the target? Does revising the prompt help at a fixed attempt budget? Do observers perceive the requested affect?
 
+This work has been submitted to the IEEE for possible publication. Copyright may be transferred without notice, after which this version may no longer be accessible.
+
 <img src="docs/protocol.svg" width="100%" alt="Two image generators and five policies produce 4,900 endpoint records. A blinded study of 300 images compares 196 representative images and 104 diagnostic examples.">
 
 ## Reproduce the results
